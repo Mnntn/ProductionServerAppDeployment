@@ -1,0 +1,8 @@
+/.env*
+/.local/
+*.key
+*.crt
+*.pem
+*.csr
+*.srl
+/seminar-02.pptx
