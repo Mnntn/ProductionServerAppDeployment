@@ -1,0 +1,16 @@
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: orders
+  namespace: shop
+spec:
+  hosts: [orders]
+  http:
+    # Только для опыта. Каждый повтор POST создаёт новый order_id.
+    - retries:
+        attempts: 2
+        perTryTimeout: 1s
+        retryOn: gateway-error
+      route:
+        - destination:
+            host: orders

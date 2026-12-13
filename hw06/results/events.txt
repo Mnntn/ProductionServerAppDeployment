@@ -1,0 +1,14 @@
+2026-12-13T22:03:16Z baseline
+2026-12-13T22:03:16Z delete catalog-v1-6bf59cfd76-bmrt2
+2026-12-13T22:03:21Z Ready catalog-v1-6bf59cfd76-55dz7
+2026-12-13T22:03:51Z on shop-mesh-stand/chaos/01-ranker-delay.yaml
+2026-12-13T22:04:59Z fix fixes/01-timeout.yaml
+2026-12-13T22:06:39Z off shop-mesh-stand/chaos/01-ranker-delay.yaml
+2026-12-13T22:06:49Z on shop-mesh-stand/chaos/02-payments-errors.yaml
+2026-12-13T22:08:05Z fix fixes/02-retries.yaml
+2026-12-13T22:10:20Z off shop-mesh-stand/chaos/02-payments-errors.yaml
+2026-12-13T22:10:20Z on shop-mesh-stand/chaos/03-catalog-bad-replica.yaml
+2026-12-13T22:10:24Z v2 Ready
+2026-12-13T22:11:40Z fix fixes/03-outlier-detection.yaml
+2026-12-13T22:12:55Z off shop-mesh-stand/chaos/03-catalog-bad-replica.yaml
+2026-12-13T22:12:56Z reset

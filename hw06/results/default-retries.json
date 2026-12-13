@@ -1,0 +1,16 @@
+{
+  "cluster": "outbound|8080||orders.shop.svc.cluster.local",
+  "retryPolicy": {
+    "retryOn": "connect-failure,refused-stream,unavailable,cancelled,retriable-status-codes",
+    "numRetries": 2,
+    "retryHostPredicate": [
+      {
+        "name": "envoy.retry_host_predicates.previous_hosts",
+        "typedConfig": {
+          "@type": "type.googleapis.com/envoy.extensions.retry.host.previous_hosts.v3.PreviousHostsPredicate"
+        }
+      }
+    ],
+    "hostSelectionRetryMaxAttempts": "5"
+  }
+}

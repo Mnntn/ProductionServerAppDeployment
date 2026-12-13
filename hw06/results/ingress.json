@@ -1,0 +1,12 @@
+{
+  "query": "sum(rate(istio_requests_total{reporter=\"source\",source_workload=\"istio-ingress\",response_code=~\"2..\"}[1m])) / sum(rate(istio_requests_total{reporter=\"source\",source_workload=\"istio-ingress\"}[1m]))",
+  "result": [
+    {
+      "metric": {},
+      "value": [
+        1797199396.905,
+        "1"
+      ]
+    }
+  ]
+}

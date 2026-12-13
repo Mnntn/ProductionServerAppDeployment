@@ -1,0 +1,30 @@
+# Исправление к эксперименту 3 — ЗАГОТОВКА. Заполните все места «___» и примените:
+#   kubectl --context kind-c06-mesh apply -f fixes/03-outlier-detection.yaml
+# Убрать исправление:
+#   kubectl --context kind-c06-mesh delete -f fixes/03-outlier-detection.yaml
+#
+# Цель: клиенты сами перестают отправлять запросы в под, который отвечает ошибками,
+#   даже если Kubernetes считает этот под готовым (readiness проходит).
+# Инструмент: outlier detection («пассивная проверка здоровья») в DestinationRule.
+#   Документация: https://istio.io/latest/docs/reference/config/networking/destination-rule/#OutlierDetection
+# Проверка: примените файл при включённом эксперименте 3; смотрите на Пульт, в Kiali и в логи
+#   istio-proxy подов shop — туда пишутся события исключения (строки с "action":"EJECT").
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata:
+  name: ___                         # TODO: принято называть так же, как сервис в host
+  namespace: shop
+spec:
+  host: ___                         # TODO: для какого сервиса правило?
+  trafficPolicy:
+    outlierDetection:
+      consecutive5xxErrors: ___     # TODO: после скольких ответов 5xx подряд исключать под
+      interval: ___                 # TODO: как часто пересматривать список исключённых (например 5s)
+      baseEjectionTime: ___         # TODO: на сколько исключать под в первый раз (например 30s)
+      maxEjectionPercent: ___       # TODO: какую долю подов (%) можно исключить одновременно?
+                                    #   Что будет, если исключить все?
+#
+# Дополнительное задание — второй документ в этом же файле (после строки ---): VirtualService
+# с повторами (retries) на маршруте к этому сервису. Тогда и те немногие запросы, что успели попасть
+# в плохой под до его исключения, не дойдут до пользователя. Какие коды здесь нужно повторять? Почему
+# повторять запросы к каталогу безопасно, а, например, оформление заказа — не всегда?

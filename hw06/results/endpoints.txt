@@ -1,0 +1,12 @@
+pod/shop-55d68b7fff-t4vdf
+ENDPOINT             STATUS      OUTLIER CHECK     CLUSTER
+10.244.0.10:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.13:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.21:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.22:8080     HEALTHY     FAILED            outbound|8080||catalog.shop.svc.cluster.local
+pod/shop-55d68b7fff-vwrrl
+ENDPOINT             STATUS      OUTLIER CHECK     CLUSTER
+10.244.0.10:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.13:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.21:8080     HEALTHY     OK                outbound|8080||catalog.shop.svc.cluster.local
+10.244.0.22:8080     HEALTHY     FAILED            outbound|8080||catalog.shop.svc.cluster.local

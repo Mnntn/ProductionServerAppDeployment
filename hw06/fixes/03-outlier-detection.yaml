@@ -1,0 +1,35 @@
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata:
+  name: catalog
+  namespace: shop
+spec:
+  host: catalog
+  trafficPolicy:
+    outlierDetection:
+      consecutive5xxErrors: 2
+      interval: 5s
+      baseEjectionTime: 30s
+      maxEjectionPercent: 25
+---
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: catalog
+  namespace: shop
+spec:
+  hosts: [catalog]
+  http:
+    - match:
+        - method:
+            exact: GET
+      retries:
+        attempts: 2
+        perTryTimeout: 500ms
+        retryOn: 5xx
+      route:
+        - destination:
+            host: catalog
+    - route:
+        - destination:
+            host: catalog

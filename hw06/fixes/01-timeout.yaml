@@ -1,0 +1,12 @@
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: recommendations
+  namespace: shop
+spec:
+  hosts: [recommendations]
+  http:
+    - timeout: 300ms
+      route:
+        - destination:
+            host: recommendations

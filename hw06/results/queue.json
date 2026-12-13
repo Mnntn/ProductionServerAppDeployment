@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-13T22:04:42.791Z",
+  "service": "shop",
+  "version": "v1",
+  "pod": "shop-55d68b7fff-vwrrl",
+  "method": "POST",
+  "path": "/checkout",
+  "status": 201,
+  "duration_ms": 12928,
+  "request_id": "05a8da57-f765-4858-94dc-650cec8ad7dd",
+  "queue_ms": 12865,
+  "calls": [
+    {
+      "to": "orders",
+      "status": 201,
+      "ms": 62
+    }
+  ],
+  "client_gone": true,
+  "order_id": "ord-d7667333"
+}

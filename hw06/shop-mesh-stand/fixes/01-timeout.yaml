@@ -1,0 +1,27 @@
+# Исправление к эксперименту 1 — ЗАГОТОВКА. Заполните все места «___» и примените:
+#   kubectl --context kind-c06-mesh apply -f fixes/01-timeout.yaml
+# Убрать исправление:
+#   kubectl --context kind-c06-mesh delete -f fixes/01-timeout.yaml
+#
+# Цель: медленный НЕОБЯЗАТЕЛЬНЫЙ сервис не должен тормозить магазин.
+# Инструмент: таймаут маршрута в VirtualService — поле timeout (например 1.5s или 300ms).
+#   Документация: https://istio.io/latest/docs/reference/config/networking/virtual-service/#HTTPRoute
+# Проверка: примените файл при включённом эксперименте 1 и смотрите на Пульт.
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: ___                 # TODO: принято называть так же, как сервис в hosts
+  namespace: shop
+spec:
+  hosts:
+    - ___                   # TODO: на запросы к какому сервису ставим таймаут?
+                            #   Подсказка: в VirtualService ranker, рядом с fault, таймаут
+                            #   не сработает. Почему — см. описание поля fault в документации
+                            #   HTTPRoute (ссылка выше).
+  http:
+    - timeout: ___          # TODO: сколько ждать ответа? Посмотрите, сколько этот вызов длится
+                            #   в норме (логи сервисов, Prometheus), и оставьте разумный запас.
+                            #   Чем рискуем, если таймаут слишком мал? А если слишком велик?
+      route:
+        - destination:
+            host: ___       # TODO: тот же сервис, что в hosts

@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-12-13T22:02:43Z",
+  "duration": 60,
+  "graphType": "versionedApp",
+  "edges": [
+    {
+      "from": "orders",
+      "to": "payments",
+      "healthStatus": "Healthy",
+      "responseTime": "96",
+      "rates": {
+        "http": "0.50",
+        "httpPercentReq": "100.0"
+      },
+      "responses": {
+        "200": {
+          "flags": {
+            "-": "100.0"
+          },
+          "hosts": {
+            "payments.shop.svc.cluster.local": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "from": "recommendations",
+      "to": "ranker",
+      "healthStatus": "Healthy",
+      "responseTime": "45",
+      "rates": {
+        "http": "3.80",
+        "httpPercentReq": "100.0"
+      },
+      "responses": {
+        "200": {
+          "flags": {
+            "-": "100.0"
+          },
+          "hosts": {
+            "ranker.shop.svc.cluster.local": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "from": "shop",
+      "to": "catalog-v1",
+      "healthStatus": "Healthy",
+      "responseTime": "24",
+      "rates": {
+        "http": "4.40",
+        "httpPercentReq": "48.4"
+      },
+      "responses": {
+        "200": {
+          "flags": {
+            "-": "100.0"
+          },
+          "hosts": {
+            "catalog.shop.svc.cluster.local": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "from": "shop",
+      "to": "orders",
+      "healthStatus": "Healthy",
+      "responseTime": "96",
+      "rates": {
+        "http": "0.60",
+        "httpPercentReq": "6.6"
+      },
+      "responses": {
+        "201": {
+          "flags": {
+            "-": "100.0"
+          },
+          "hosts": {
+            "orders.shop.svc.cluster.local": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "from": "shop",
+      "to": "recommendations",
+      "healthStatus": "Healthy",
+      "responseTime": "47",
+      "rates": {
+        "http": "4.10",
+        "httpPercentReq": "45.1"
+      },
+      "responses": {
+        "200": {
+          "flags": {
+            "-": "100.0"
+          },
+          "hosts": {
+            "recommendations.shop.svc.cluster.local": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "from": "istio-ingress",
+      "to": "shop",
+      "healthStatus": "Healthy",
+      "responseTime": "91",
+      "rates": {
+        "http": "4.80",
+        "httpPercentReq": "100.0"
+      },
+      "responses": {
+        "200": {
+          "flags": {
+            "-": "87.5"
+          },
+          "hosts": {
+            "shop.shop.svc.cluster.local": "87.5"
+          }
+        },
+        "201": {
+          "flags": {
+            "-": "12.5"
+          },
+          "hosts": {
+            "shop.shop.svc.cluster.local": "12.5"
+          }
+        }
+      }
+    }
+  ]
+}

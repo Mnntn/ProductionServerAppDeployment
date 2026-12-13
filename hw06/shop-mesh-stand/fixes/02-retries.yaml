@@ -1,0 +1,32 @@
+# Исправление к эксперименту 2 — ЗАГОТОВКА. Заполните все места «___» и примените:
+#   kubectl --context kind-c06-mesh apply -f fixes/02-retries.yaml
+# Убрать исправление:
+#   kubectl --context kind-c06-mesh delete -f fixes/02-retries.yaml
+#
+# Цель: случайные, непостоянные отказы оплаты не должны доходить до пользователя.
+# Инструмент: повторы (retries) в VirtualService.
+#   Документация: https://istio.io/latest/docs/reference/config/networking/virtual-service/#HTTPRetry
+#   Возможные значения retryOn (условия повтора Envoy):
+#   https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/router_filter#x-envoy-retry-on
+# Проверка: примените файл при включённом эксперименте 2; смотрите на Пульт и в Prometheus.
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: ___                 # TODO: принято называть так же, как сервис в hosts
+  namespace: shop
+spec:
+  hosts:
+    - ___                   # TODO: запросы к какому сервису повторять? Повторы в VirtualService
+                            #   payments, где включена fault injection, не сработают (как и таймаут
+                            #   в эксперименте 1). Значит, повторять нужно на другом «прыжке» — каком?
+  http:
+    - retries:
+        attempts: ___       # TODO: сколько повторов (не считая первой попытки)
+        perTryTimeout: ___  # TODO: сколько ждать одну попытку (например 1s)
+        retryOn: ___        # TODO: при каких ответах повторять (через запятую)? Посмотрите в логах
+                            #   сервисов и в access-логе Envoy, каким кодом отвечает сервис, когда
+                            #   оплата не прошла. Политика повторов Istio по умолчанию такой код
+                            #   не повторяет — почему?
+      route:
+        - destination:
+            host: ___       # TODO: тот же сервис, что в hosts

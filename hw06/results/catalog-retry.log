@@ -1,0 +1,2 @@
+{"time": "2026-12-13T22:12:19.337Z", "service": "catalog", "version": "v2", "pod": "catalog-v2-64d87cdd6c-p47h4", "method": "GET", "path": "/products/1", "status": 500, "duration_ms": 10, "request_id": "d476c4ca-4b8d-4943-97ab-9643ae6f3724"}
+{"time": "2026-12-13T22:12:19.376Z", "service": "catalog", "version": "v1", "pod": "catalog-v1-6bf59cfd76-dn6pk", "method": "GET", "path": "/products/1", "status": 200, "duration_ms": 19, "request_id": "d476c4ca-4b8d-4943-97ab-9643ae6f3724"}
