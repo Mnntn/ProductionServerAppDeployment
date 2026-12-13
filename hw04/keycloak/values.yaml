@@ -1,0 +1,12 @@
+keycloak:
+  repository: quay.io/keycloak/keycloak
+  publicUrl: https://localhost:18443
+  nodePort: 30443
+  admin: admin
+  tlsSecret: keycloak-tls
+  adminSecret: keycloak-admin
+
+postgres:
+  image: postgres:17.12-alpine
+  credentialsSecret: keycloak-db
+  storage: 1Gi
