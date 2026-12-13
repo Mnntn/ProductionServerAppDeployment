@@ -1,0 +1,5 @@
+EVENT   NAME               UID                                    READY
+ADDED   main-garland-0-0   2cc731b0-e9f3-4767-a3ad-087ac514553b   true
+DELETED   main-garland-0-0   2cc731b0-e9f3-4767-a3ad-087ac514553b   true
+ADDED     main-garland-0-0   85baa5d1-a2fb-4382-ad48-190e11bea437   <none>
+MODIFIED   main-garland-0-0   85baa5d1-a2fb-4382-ad48-190e11bea437   true

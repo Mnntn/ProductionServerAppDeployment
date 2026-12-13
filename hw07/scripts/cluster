@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname "$0")/env.sh"
+case "$(docker context inspect --format '{{.Endpoints.docker.Host}}')" in
+  unix://*) ;;
+  *) echo "Нужен локальный Docker с Unix-сокетом" >&2; exit 1 ;;
+esac
+if kind get clusters | grep -Fxq "$CLUSTER"; then
+  kind get kubeconfig --name "$CLUSTER" > "$KUBECONFIG"
+else
+  kind create cluster --name "$CLUSTER" --kubeconfig "$KUBECONFIG" --wait 120s \
+    --image kindest/node:v1.37.0@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5
+fi
+chmod 600 "$KUBECONFIG"
+"$ROOT/scripts/k" get nodes

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+./scripts/k patch garland garland-1 --type=merge -p '{"spec":{"size":20}}'
+./scripts/k patch tree main --type=merge -p '{"spec":{"garlandSize":20}}'
+./scripts/k wait --timeout=45s --for=jsonpath='{.status.ready}'=true garland/garland-1 tree/main

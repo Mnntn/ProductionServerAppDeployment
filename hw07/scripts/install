@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname "$0")/env.sh"
+cd "$ROOT"
+case "${1:-}" in
+  --local-ball) local_ball=true ;;
+  "") local_ball=false ;;
+  *) echo "Usage: scripts/install [--local-ball]" >&2; exit 2 ;;
+esac
+./scripts/cluster
+./scripts/k apply -f manifests/namespace.yaml -f manifests/rbac.yaml
+if [[ $local_ball == true ]]; then
+  ./scripts/k apply -f local-ball/ball.yaml
+fi
+./scripts/k wait --for=condition=Established --timeout=45s crd/balls.newyear.example.com
+./scripts/k apply -f manifests/crds/
+./scripts/k wait --for=condition=Established --timeout=45s -f manifests/crds/
+
+mkdir -p .local/image
+arch=$(docker version --format '{{.Server.Arch}}')
+(
+  cd controller
+  CGO_ENABLED=0 GOOS=linux GOARCH="$arch" go build -buildvcs=false -trimpath -ldflags="-s -w" \
+    -o "$ROOT/.local/image/newyear-controller" .
+)
+tag=$(cat controller/Dockerfile .local/image/newyear-controller | shasum -a 256 | cut -c1-16)
+image="psad-hw07-controller:$tag"
+docker build -t "$image" -f controller/Dockerfile .local/image
+kind load docker-image --name "$CLUSTER" "$image"
+sed -e "s/psad-hw07-controller:local/$image/" -e "s/value: \"false\"/value: \"$local_ball\"/" \
+  manifests/deployment.yaml | ./scripts/k apply -f -
+./scripts/k rollout status deployment/newyear-controller --timeout=90s

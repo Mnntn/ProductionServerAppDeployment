@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: newyear-controller
+  namespace: newyear
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels: {app: newyear-controller}
+  template:
+    metadata:
+      labels: {app: newyear-controller}
+    spec:
+      serviceAccountName: newyear-controller
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: controller
+          image: psad-hw07-controller:local
+          imagePullPolicy: Never
+          env:
+            - name: LOCAL_BALL
+              value: "false"
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: [ALL]
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {cpu: 250m, memory: 96Mi}

@@ -1,0 +1,11 @@
+2026/12/13 21:11:07 namespace=newyear localBall=false
+ball.newyear.example.com/local-switch created
+NAME           SIZE   COLOR   READY
+local-switch   20     gold
+Found 2 pods, using pod/newyear-controller-77894fb56f-nqvr6
+2026/12/13 21:11:13 namespace=newyear localBall=true
+ball.newyear.example.com/local-switch condition met
+NAME           SIZE   COLOR   READY
+local-switch   20     gold    true
+ball.newyear.example.com "local-switch" deleted from newyear namespace
+OK  28 объектов, все готовы. Состав, spec, status, метки и владельцы проверены

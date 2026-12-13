@@ -1,0 +1,397 @@
+#!/usr/bin/env python3
+"""Приёмочные проверки для выделенного kind-psad-hw07. Нужен локальный Ball."""
+import argparse
+import json
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUP = "newyear.example.com"
+VERSION = GROUP + "/v1"
+SA = "system:serviceaccount:newyear:newyear-controller"
+GARLAND = "Garland/garland-1"
+TREE = "Tree/main"
+BALL = "Ball/main-garland-0-0"
+COLORS = ["red", "gold", "blue"]
+
+
+def run(*args, body=None, success=True):
+    r = subprocess.run(
+        ["./scripts/k", *args],
+        cwd=ROOT,
+        text=True,
+        capture_output=True,
+        input=json.dumps(body) if body is not None else None,
+        timeout=60,
+    )
+    if (r.returncode == 0) != success:
+        raise RuntimeError(f"kubectl {' '.join(args)}\n{r.stdout}{r.stderr}")
+    return r.stdout.strip() if success else (r.stdout + r.stderr).strip()
+
+
+def get(*args):
+    return json.loads(run("get", *args, "-o", "json"))
+
+
+def snapshot():
+    return {f"{o['kind']}/{o['metadata']['name']}": o for o in get("trees,garlands,stars,balls")["items"]}
+
+
+def wait_for(check, seconds=35):
+    deadline = time.monotonic() + seconds
+    while True:
+        state = snapshot()
+        try:
+            check(state)
+            return state
+        except (AssertionError, KeyError) as err:
+            if time.monotonic() >= deadline:
+                raise AssertionError(f"Не дождались состояния: {err}\n{list(state)}") from err
+            time.sleep(0.25)
+
+
+def patch(key, values, field="spec"):
+    options = ["--subresource=status"] if field == "status" else []
+    run("patch", key.lower(), "--type=merge", *options, "-p", json.dumps({field: values}))
+
+
+def check_state(
+    state,
+    original=False,
+    garlands=3,
+    star=True,
+    height=200,
+    size=20,
+    count=5,
+    colors=COLORS,
+    standalone_size=20,
+    unready=False,
+):
+    """Проверить весь граф, в том числе отсутствие лишних ресурсов и чужих UID."""
+    wanted = set()
+
+    def expect(key, spec, status, parent=None):
+        wanted.add(key)
+        o = state[key]
+        m = o["metadata"]
+        assert o["apiVersion"] == VERSION and m["namespace"] == "newyear"
+        assert not m.get("deletionTimestamp"), key
+        assert o["spec"] == spec, (key, o["spec"], spec)
+        assert o.get("status") == status, (key, o.get("status"), status)
+        if not parent:
+            assert not m.get("ownerReferences"), key
+            return
+        kind, name = parent.split("/")
+        assert m["labels"]["app"] == o["kind"].lower(), key
+        assert m["labels"][GROUP + "/" + kind.lower()] == name, key
+        assert m["ownerReferences"] == [
+            {
+                "apiVersion": VERSION,
+                "kind": kind,
+                "name": name,
+                "uid": state[parent]["metadata"]["uid"],
+                "controller": True,
+                "blockOwnerDeletion": True,
+            }
+        ], key
+
+    def garland(key, length, diameter, palette, owner=None):
+        actual = 0
+        ready = True
+        for i in range(length):
+            color = palette[i % len(palette)]
+            if color == "gold" and diameter < 20:
+                ready = False
+                continue
+            ball = f"Ball/{key.split('/')[1]}-{i}"
+            ok = not (unready and ball == BALL)
+            expect(ball, dict(size=diameter, color=color), dict(ready=ok), key)
+            actual += 1
+            ready = ready and ok
+        expect(
+            key,
+            dict(size=diameter, colors=palette, count=length, spacing=15),
+            dict(ready=ready, balls=actual),
+            owner,
+        )
+
+    expect("Ball/red-1", dict(size=30, color="red"), dict(ready=True))
+    expect("Star/top", dict(size=25, color="gold", glow=True), dict(ready=True))
+    garland(GARLAND, count, 10 if original else standalone_size, colors)
+    if garlands is not None:
+        size = 8 if original else size
+        expect(
+            TREE,
+            dict(height=height, star=star, garlands=garlands, garlandSize=size),
+            dict(ready=not (original or unready), star=star, garlands=garlands),
+        )
+        for i in range(garlands):
+            garland(f"Garland/main-garland-{i}", 5, size, COLORS, TREE)
+        if star:
+            expect(
+                "Star/main-star",
+                dict(size=max(10, height // 10), color="gold", glow=True),
+                dict(ready=True),
+                TREE,
+            )
+    assert set(state) == wanted, set(state) ^ wanted
+
+
+def settled(**kwargs):
+    return wait_for(lambda state: check_state(state, **kwargs))
+
+
+def versions(state):
+    return {k: (v["metadata"]["uid"], v["metadata"]["resourceVersion"]) for k, v in state.items()}
+
+
+def validation():
+    def dry(kind, spec, valid=True, *, name="validation-probe", **extra):
+        obj = {
+            "apiVersion": VERSION,
+            "kind": kind,
+            "metadata": {"name": name},
+            "spec": spec,
+            **extra,
+        }
+        result = run("create", "--dry-run=server", "-o", "json", "-f", "-", body=obj, success=valid)
+        if valid:
+            return json.loads(result)
+        assert "invalid" in result.lower(), result
+        return result
+
+    tree = dry("Tree", dict(height=50), status={"ready": True})
+    assert "status" not in tree
+    assert tree["spec"] == dict(height=50, garlands=1, star=True, garlandSize=10)
+    assert dry("Star", dict(size=5, color="gold"))["spec"]["glow"] is True
+    g = dict(count=25, size=25, colors=["red"])
+    assert dry("Garland", g)["spec"]["spacing"] == 15
+    for kind, spec, limit in (
+        ("Tree", dict(height=200), 53),
+        ("Tree", dict(height=200, garlands=10), 53),
+        ("Tree", dict(height=200, garlands=0), 63),
+        ("Garland", g, 63),
+    ):
+        dry(kind, spec, name="x" * limit)
+        msg = dry(kind, spec, False, name="x" * (limit + 1))
+        assert "metadata.name" in msg and str(limit) in msg, msg
+    print("OK  Длина имени: Tree с гирляндами до 53 символов, без них до 63, Garland до 63")
+    dry("Ball", dict(color="gold", size=20))
+    dry("Ball", dict(color="gold", size=21))
+    for n in (8, 10, 19):
+        msg = dry("Ball", dict(color="gold", size=n), False)
+        assert "gold requires size >= 20" in msg
+        print(f"Ball gold size={n}: {msg}")
+    assert "1000" in dry("Garland", dict(g, count=26), False)
+    assert "1000" in dry("Garland", dict(g, spacing=16), False)
+    assert "garland or a star" in dry("Tree", dict(height=200, garlands=0, star=False), False)
+    invalid = {
+        "Ball": [{}, dict(size=0), dict(size=101), dict(size=20, color="pink")],
+        "Star": [{}, dict(size=4), dict(size=61), dict(size=20, color="blue"), dict(size=20, glow=1)],
+        "Garland": [
+            dict(g, **v)
+            for v in [
+                dict(colors=[]),
+                dict(colors=["red"] * 11),
+                dict(colors=["white"]),
+                dict(count=0),
+                dict(count=51),
+                dict(size=0),
+                dict(size=101),
+                dict(spacing=4),
+                dict(spacing=51),
+            ]
+        ]
+        + [dict(count=1, size=10)],
+        "Tree": [
+            {},
+            dict(height=49),
+            dict(height=501),
+            dict(height=100, garlands=-1),
+            dict(height=100, garlands=11),
+            dict(height=100, garlandSize=0),
+            dict(height=100, garlandSize=101),
+        ],
+    }
+    for kind, cases in invalid.items():
+        for spec in cases:
+            dry(kind, spec, False)
+    print("OK  OpenAPI, CEL, значения по умолчанию, игнорирование status на POST")
+
+
+def rbac():
+    (pod,) = (
+        item for item in get("pods", "-l", "app=newyear-controller")["items"]
+        if not item["metadata"].get("deletionTimestamp")
+    )
+    assert pod["spec"]["serviceAccountName"] == "newyear-controller"
+    assert pod["status"]["containerStatuses"][0]["ready"]
+    print(f"Pod {pod['metadata']['name']}, ServiceAccount newyear-controller")
+    rules = run("auth", "can-i", "--list", "--as=" + SA)
+    for line in rules.splitlines():
+        # Non-resource URL discovery rules start with an empty resource column.
+        if not line.startswith(" "):
+            assert "*" not in line and "secrets" not in line, line
+    role = get("role", "newyear-controller")
+    assert "*" not in json.dumps(role["rules"])
+    assert "secrets" not in json.dumps(role["rules"])
+    assert len(role["rules"]) == 3
+    assert all(rule["apiGroups"] == [GROUP] for rule in role["rules"])
+
+    def can(verb, resource, allowed):
+        name, _, sub = resource.partition("/")
+        opts = ["--subresource=" + sub] if sub else []
+        if name != "secrets":
+            name += "." + GROUP
+        response = run("auth", "can-i", verb, name, *opts, "--as=" + SA, success=allowed)
+        assert response == ("yes" if allowed else "no"), (resource, verb, response)
+
+    for name in ("balls", "stars", "garlands", "trees"):
+        for verb in ("get", "list", "watch"):
+            can(verb, name, True)
+        for verb in ("create", "delete"):
+            can(verb, name, name != "trees")
+        for verb in ("patch", "update"):
+            can(verb, name + "/status", True)
+            can(verb, name, False)
+    for verb in ("get", "list", "watch", "create", "delete", "patch", "update"):
+        can(verb, "secrets", False)
+    for name in ("trees", "garlands"):
+        can("update", name + "/finalizers", False)
+    print("OK  RBAC: чтение, создание и удаление детей, patch/update status")
+    print("OK  Запрещены Secrets, запись spec, создание/удаление Tree, update finalizers")
+
+    denied = run(
+        "create", "--as=" + SA, "--dry-run=server", "-f", "материалы/examples/tree.yaml", success=False
+    )
+    assert "Forbidden" in denied and 'cannot create resource "trees"' in denied, denied
+    print(denied)
+    state = snapshot()
+    for key in ("Star/main-star", "Garland/main-garland-0", BALL):
+        child = state[key]
+        (ref,) = child["metadata"]["ownerReferences"]
+        assert ref["blockOwnerDeletion"] and ref["controller"]
+        body = {
+            "apiVersion": VERSION,
+            "kind": child["kind"],
+            "spec": child["spec"],
+            "metadata": {"name": "owner-probe", "ownerReferences": [ref]},
+        }
+        reply = json.loads(
+            run("create", "--as=" + SA, "--dry-run=server", "-o", "json", "-f", "-", body=body)
+        )
+        assert reply["metadata"]["ownerReferences"] == [ref]
+        print(f"OK  {child['kind']} -> {ref['kind']}, blockOwnerDeletion=true (server dry-run)")
+
+
+def idempotence():
+    before = versions(settled())
+    run("rollout", "restart", "deployment/newyear-controller")
+    run("rollout", "status", "deployment/newyear-controller", "--timeout=45s")
+    time.sleep(3)
+    assert versions(settled()) == before
+    print(f"OK  Рестарт контроллера и 3 с ожидания: UID и resourceVersion прежние у {len(before)} объектов")
+
+
+def recovery():
+    old = versions(settled())[BALL][0]
+    start = time.monotonic()
+    print(run("delete", "ball", "main-garland-0-0", "--wait=false"))
+    while True:
+        obj = run("get", "ball", "main-garland-0-0", "--ignore-not-found", "-o", "json")
+        elapsed = time.monotonic() - start
+        assert elapsed <= 5, f"Восстановление дольше 5 с ({elapsed:.3f})"
+        if obj:
+            obj = json.loads(obj)
+            uid = obj["metadata"]["uid"]
+            if uid != old and obj.get("status", {}).get("ready") is True:
+                break
+        time.sleep(0.08)
+    print(f"UID до     {old}\nUID после  {uid}")
+    print(f"OK  main-garland-0-0: новый UID и ready=true за {elapsed:.3f} с (лимит 5 с)")
+    settled()
+
+
+def changes():
+    patch(BALL, {"ready": False}, "status")
+    settled(unready=True)
+    patch(BALL, {"ready": None}, "status")
+    settled()
+    print("OK  Ball.ready=false при 5/5 -> Garland и Tree не готовы, после сброса снова готовы")
+    patch(GARLAND, dict(count=2, size=12, colors=["green", "silver"]))
+    settled(count=2, standalone_size=12, colors=["green", "silver"])
+    patch(GARLAND, dict(count=7, size=20, colors=COLORS))
+    settled(count=7)
+    patch(GARLAND, dict(count=5))
+    settled()
+    print("OK  Garland: 5 -> 2 -> 7 -> 5, изменение размера и циклической палитры")
+    patch(TREE, dict(garlands=1, star=False, garlandSize=25))
+    settled(garlands=1, star=False, size=25)
+    patch(TREE, dict(garlands=0, star=True, height=70))
+    settled(garlands=0, height=70, size=25)
+    patch(TREE, dict(garlands=3, height=219, garlandSize=20))
+    settled(height=219)
+    patch(TREE, dict(height=200))
+    settled()
+    print("OK  Tree: 3 -> 1 -> 0 -> 3, без звезды, только звезда, размеры 10, 21 и 20")
+    patch(BALL, dict(color="green"))
+    run("label", "ball", "main-garland-0-2", GROUP + "/garland-")
+    settled()
+    print("OK  Восстановлены цвет и потерянная метка у управляемых шариков")
+
+
+def cascade():
+    before = versions(settled())
+    print(run("delete", "tree", "main"))
+    after = versions(settled(garlands=None))
+    assert all(before[k] == value for k, value in after.items())
+    print(
+        f"OK  Удалено {len(before)-len(after)} объектов с main, сохранились {len(after)} с прежними UID и версиями"
+    )
+    print(run("get", "garlands,stars,balls"))
+    run("apply", "-f", "материалы/examples/tree.yaml")
+    patch(TREE, dict(garlandSize=20))
+    settled()
+    print("OK  Tree/main создана заново с garlandSize=20, ready=true")
+
+
+def full():
+    validation()
+    print(run("apply", "-f", "материалы/examples/"))
+    initial = versions(settled(original=True))
+    time.sleep(2)
+    assert versions(settled(original=True)) == initial
+    print(run("get", "garlands,trees"))
+    print("OK  Исходные примеры: 3/5 на каждой гирлянде, индексы 0, 2, 3. Версии стабильны")
+    subprocess.run(["./scripts/size20"], cwd=ROOT, check=True)
+    settled()
+    print(run("get", "garlands,trees"))
+    rbac()
+    idempotence()
+    changes()
+    recovery()
+    cascade()
+    print("OK  Итог: 1 Tree, 4 Garland, 2 Star, 21 Ball. Все готовы, владельцы и метки проверены")
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Для проверок нужен Python без -O")
+    sys.stdout.reconfigure(line_buffering=True)
+    actions = {
+        "all": full,
+        "rbac": rbac,
+        "recovery": recovery,
+        "cascade": cascade,
+        "ready": settled,
+        "validation": validation,
+    }
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("step", choices=actions, nargs="?", default="all")
+    step = parser.parse_args().step
+    assert run("config", "current-context") == "kind-psad-hw07"
+    actions[step]()
+    if step == "ready":
+        print("OK  28 объектов, все готовы. Состав, spec, status, метки и владельцы проверены")

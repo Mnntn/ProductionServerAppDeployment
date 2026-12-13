@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname "$0")/env.sh"
+exec kubectl --kubeconfig="$KUBECONFIG" --context="$CONTEXT" --cache-dir="$ROOT/.local/kube-cache" -n newyear "$@"
