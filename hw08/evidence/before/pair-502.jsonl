@@ -1,0 +1,2 @@
+{"time": "2026-12-14T00:19:43.542Z", "level": "ERROR", "service": "orders", "trace_id": "1bc8c25a02ba154b6fa9f124e8b46d5e", "span_id": "109e02be4340cda6", "message": "order failed: payment error", "order_id": "ord-54a105bf", "user": "u04", "payments_status": 503}
+{"time": "2026-12-14T00:19:43.541Z", "level": "ERROR", "service": "payments", "trace_id": "6149e83f271a34136ef166d06b89b96e", "span_id": "5523098e882625f2", "message": "payment provider error", "order_id": "ord-54a105bf", "amount": 17620, "provider": "acme-pay", "provider_status": 503}

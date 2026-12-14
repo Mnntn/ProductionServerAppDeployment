@@ -1,0 +1,1 @@
+{"user": "u01", "items": [{"product_id": 8, "name": "Блокнот", "price": 450, "qty": 1}], "total": 450, "recent_orders": [{"order_id": "ord-4cd64830", "amount": 450, "created_at": 1797207789}, {"order_id": "ord-46909fc8", "amount": 450, "created_at": 1797207764}, {"order_id": "ord-2a036168", "amount": 450, "created_at": 1797207748}]}

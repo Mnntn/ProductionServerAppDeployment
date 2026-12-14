@@ -1,0 +1,49 @@
+# OpenTelemetry Collector стенда: принимает спаны от сервисов магазина и отправляет их в Jaeger.
+# Конвейер (pipeline) трейсов: receivers — откуда данные приходят, processors — что с ними делать
+# по пути, exporters — куда отправлять. Порядок processors в pipeline — это порядок обработки.
+#
+# После правки файла: docker compose restart otel-collector
+# Проверка: docker compose logs otel-collector --tail 20 — без ошибок, в конце «Everything is ready».
+
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318      # сюда сервисы магазина отправляют спаны (OTLP/HTTP)
+
+processors:
+  # Защита от нехватки памяти: у предела collector временно перестаёт принимать данные.
+  memory_limiter:
+    check_interval: 1s
+    limit_mib: 400
+    spike_limit_mib: 80
+
+  # Собирает спаны в пачки: меньше запросов к Jaeger.
+  batch: {}
+
+  # Задание 3: здесь будет процессор tail_sampling.
+
+exporters:
+  otlp_grpc/jaeger:
+    endpoint: jaeger:4317
+    tls:
+      insecure: true                # внутри стенда — без TLS
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, batch]
+      exporters: [otlp_grpc/jaeger]
+  telemetry:
+    logs:
+      level: info
+    # Метрики самого collector: с компьютера — http://localhost:20788/metrics
+    metrics:
+      level: normal
+      readers:
+        - pull:
+            exporter:
+              prometheus:
+                host: 0.0.0.0
+                port: 8888

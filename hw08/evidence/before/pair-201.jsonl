@@ -1,0 +1,2 @@
+{"time": "2026-12-14T00:19:42.774Z", "level": "INFO", "service": "orders", "trace_id": "dadc491200c4d0ea40f300f7e74d7aeb", "span_id": "3bd54754d2fd0dfb", "message": "order created", "order_id": "ord-77a8616f", "user": "u06", "amount": 15530, "payment_id": "pay-b2c86e46"}
+{"time": "2026-12-14T00:19:42.756Z", "level": "INFO", "service": "payments", "trace_id": "74a827abf4eec37319c4724d86d483c1", "span_id": "d908a7d98c7d3c90", "message": "payment approved", "order_id": "ord-77a8616f", "amount": 15530, "payment_id": "pay-b2c86e46", "three_ds": false}

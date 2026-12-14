@@ -1,0 +1,25 @@
+ Container c07-tracing-loadgen-1 Stopping 
+ Container c07-tracing-loadgen-1 Stopped 
+ Container c07-tracing-frontend-1 Stopping 
+ Container c07-tracing-frontend-1 Stopped 
+ Container c07-tracing-orders-1 Stopping 
+ Container c07-tracing-cart-1 Stopping 
+ Container c07-tracing-orders-1 Stopped 
+ Container c07-tracing-catalog-1 Stopping 
+ Container c07-tracing-payments-1 Stopping 
+ Container c07-tracing-cart-1 Stopped 
+ Container c07-tracing-payments-1 Stopped 
+ Container c07-tracing-catalog-1 Stopped 
+ Container c07-tracing-otel-collector-1 Stopping 
+ Container c07-tracing-otel-collector-1 Stopped 
+ Container c07-tracing-jaeger-1 Stopping 
+ Container c07-tracing-jaeger-1 Stopped 
+NAME                           IMAGE                                          COMMAND                  SERVICE          CREATED         STATUS                              PORTS
+c07-tracing-cart-1             c07-tracing-app:1.0                            "python cart.py"         cart             6 minutes ago   Exited (0) Less than a second ago   
+c07-tracing-catalog-1          c07-tracing-app:1.0                            "python catalog.py"      catalog          6 minutes ago   Exited (0) Less than a second ago   
+c07-tracing-frontend-1         c07-tracing-app:1.0                            "python frontend.py"     frontend         6 minutes ago   Exited (0) 1 second ago             
+c07-tracing-jaeger-1           jaegertracing/jaeger:2.23.0                    "/cmd/jaeger/jaeger-…"   jaeger           6 minutes ago   Exited (0) Less than a second ago   
+c07-tracing-loadgen-1          python:3.12.16-slim                            "python loadgen.py"      loadgen          6 minutes ago   Exited (0) 1 second ago             
+c07-tracing-orders-1           c07-tracing-app:1.0                            "python orders.py"       orders           6 minutes ago   Exited (0) Less than a second ago   
+c07-tracing-otel-collector-1   otel/opentelemetry-collector-contrib:0.165.0   "/otelcol-contrib --…"   otel-collector   6 minutes ago   Exited (0) Less than a second ago   
+c07-tracing-payments-1         c07-tracing-app:1.0                            "python payments.py"     payments         6 minutes ago   Exited (0) Less than a second ago   

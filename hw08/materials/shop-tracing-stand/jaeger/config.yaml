@@ -1,0 +1,41 @@
+# Jaeger v2: принимает трейсы от otel-collector по OTLP, хранит их в памяти и показывает
+# в веб-интерфейсе: с компьютера — http://localhost:20786
+# Jaeger v2 сам построен на OpenTelemetry Collector, поэтому файл устроен так же:
+# receivers -> processors -> exporters плюс расширения (extensions) с хранилищем и интерфейсом.
+#
+# Трейсы живут только в памяти: после перезапуска контейнера jaeger их больше нет.
+
+service:
+  extensions: [jaeger_storage, jaeger_query]
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [jaeger_storage_exporter]
+  telemetry:
+    logs:
+      level: info
+
+extensions:
+  jaeger_storage:
+    backends:
+      memstore:
+        memory:
+          max_traces: 5000          # хранить последние 5000 трейсов, более старые вытесняются
+  jaeger_query:                     # веб-интерфейс и API на порту 16686
+    enable_tracing: false           # не трассировать сам Jaeger: в списке Service только магазин
+    storage:
+      traces: memstore
+
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317      # сюда отправляет otel-collector
+
+processors:
+  batch: {}
+
+exporters:
+  jaeger_storage_exporter:
+    trace_storage: memstore

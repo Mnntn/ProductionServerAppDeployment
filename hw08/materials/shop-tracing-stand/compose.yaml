@@ -1,0 +1,167 @@
+# Стенд семинара 7 «Магазин с трассировкой».
+# Запуск: bash scripts/setup.sh (или docker compose up -d --wait). Удаление: bash scripts/teardown.sh
+#
+#   loadgen -> frontend -> cart, catalog, orders -> payments      пять сервисов магазина на Python
+#   сервисы магазина --OTLP/HTTP--> otel-collector --OTLP/gRPC--> jaeger
+#
+# С компьютера открыты только адреса 127.0.0.1:
+#   20780 — frontend (магазин), 20786 — Jaeger UI, 20788 — метрики otel-collector.
+name: c07-tracing
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "2"
+
+# Общие настройки пяти сервисов магазина. Образ один на всех, собирает его сервис frontend
+# (секция build); остальные берут готовый (pull_policy: never — не искать в Docker Hub).
+# Код подключается томом ./app -> /app: после правки .py достаточно docker compose restart <сервис>.
+x-app: &app
+  image: c07-tracing-app:1.0
+  pull_policy: never
+  working_dir: /app
+  volumes:
+    - ./app:/app:ro
+  restart: unless-stopped
+  logging: *logging
+  deploy:
+    resources:
+      limits:
+        cpus: "0.50"
+        memory: 160M
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/healthz', timeout=2)"]
+    interval: 5s
+    timeout: 3s
+    retries: 12
+    start_period: 10s
+
+x-otel-env: &otel-env
+  OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4318   # куда SDK отправляет спаны (OTLP/HTTP)
+  OTEL_BSP_SCHEDULE_DELAY: "1000"                           # отправлять накопленные спаны раз в 1 с
+  SERVICE_VERSION: "1.0.0"
+
+services:
+  frontend:
+    <<: *app
+    build: ./app
+    command: ["python", "frontend.py"]
+    environment:
+      <<: *otel-env
+      OTEL_SERVICE_NAME: frontend
+      CART_URL: http://cart:8080
+      CATALOG_URL: http://catalog:8080
+      ORDERS_URL: http://orders:8080
+    ports:
+      - "127.0.0.1:20780:8080"
+    depends_on:
+      cart: {condition: service_healthy}
+      catalog: {condition: service_healthy}
+      orders: {condition: service_healthy}
+
+  cart:
+    <<: *app
+    command: ["python", "cart.py"]
+    environment:
+      <<: *otel-env
+      OTEL_SERVICE_NAME: cart
+    depends_on:
+      otel-collector: {condition: service_started}
+
+  catalog:
+    <<: *app
+    command: ["python", "catalog.py"]
+    environment:
+      <<: *otel-env
+      OTEL_SERVICE_NAME: catalog
+    depends_on:
+      otel-collector: {condition: service_started}
+
+  orders:
+    <<: *app
+    command: ["python", "orders.py"]
+    environment:
+      <<: *otel-env
+      OTEL_SERVICE_NAME: orders
+      CATALOG_URL: http://catalog:8080
+      PAYMENTS_URL: http://payments:8080
+    depends_on:
+      catalog: {condition: service_healthy}
+      payments: {condition: service_healthy}
+
+  payments:
+    <<: *app
+    command: ["python", "payments.py"]
+    environment:
+      <<: *otel-env
+      OTEL_SERVICE_NAME: payments
+      PROVIDER_3DS_SHARE: "0.10"     # доля оплат с проверкой 3-D Secure (1,2–2 с)
+      PROVIDER_ERROR_SHARE: "0.08"   # доля оплат, на которые провайдер отвечает ошибкой 503
+    depends_on:
+      otel-collector: {condition: service_started}
+
+  # Генератор нагрузки: в среднем RATE запросов в секунду во frontend. Сводка — в его логах.
+  loadgen:
+    image: python:3.12.16-slim
+    working_dir: /app
+    command: ["python", "loadgen.py"]
+    volumes:
+      - ./loadgen:/app:ro
+    environment:
+      FRONTEND_URL: http://frontend:8080
+      RATE: "4"
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    restart: unless-stopped
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128M
+    depends_on:
+      frontend: {condition: service_healthy}
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.165.0
+    # Образ сам читает /etc/otelcol-contrib/config.yaml; подключаем папку, а не файл,
+    # чтобы правки в редакторе всегда были видны контейнеру.
+    volumes:
+      - ./otel-collector:/etc/otelcol-contrib:ro
+    environment:
+      GOMEMLIMIT: 320MiB
+    ports:
+      - "127.0.0.1:20788:8888"       # метрики самого collector (Prometheus-формат)
+    restart: unless-stopped
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    depends_on:
+      jaeger: {condition: service_healthy}
+
+  jaeger:
+    image: jaegertracing/jaeger:2.23.0
+    command: ["--config", "/etc/jaeger/config.yaml"]
+    volumes:
+      - ./jaeger:/etc/jaeger:ro
+    environment:
+      GOMEMLIMIT: 400MiB
+    ports:
+      - "127.0.0.1:20786:16686"      # веб-интерфейс Jaeger
+    restart: unless-stopped
+    logging: *logging
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:16686/"]
+      interval: 5s
+      timeout: 3s
+      retries: 24
+      start_period: 5s
