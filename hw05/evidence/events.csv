@@ -1,0 +1,1448 @@
+@timestamp,request_id,action,level,payment_channel,upstream,upstream_status,reason,http_status,duration_ms,order_id,items,version,message
+2026-12-26T00:42:20.483Z,req-d7243f41,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:20.552Z,req-d7243f41,payment.approved,INFO,primary,payments,200,,,69,,,1.4.2,payment approved
+2026-12-26T00:42:20.556Z,req-d7243f41,order.finished,INFO,primary,,,,201,73,ord-7f0126c7,,1.4.2,order created
+2026-12-26T00:42:21.003Z,req-678a3adf,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:21.081Z,req-678a3adf,payment.approved,INFO,primary,payments,200,,,78,,,1.4.2,payment approved
+2026-12-26T00:42:21.086Z,req-678a3adf,order.finished,INFO,primary,,,,201,83,ord-5246b483,,1.4.2,order created
+2026-12-26T00:42:21.496Z,req-3d47e87d,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:42:21.501Z,req-3d47e87d,order.finished,WARN,,,,validation_failed,400,5,,,1.4.2,order rejected: invalid request
+2026-12-26T00:42:22.039Z,req-9634c260,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:42:22.043Z,req-9634c260,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:42:22.491Z,req-1a40117c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:22.574Z,req-1a40117c,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:42:22.577Z,req-1a40117c,order.finished,INFO,primary,,,,201,86,ord-179c9436,,1.4.2,order created
+2026-12-26T00:42:23.033Z,req-62aa7ea9,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:23.130Z,req-62aa7ea9,payment.approved,INFO,reserve,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:42:23.133Z,req-62aa7ea9,order.finished,INFO,reserve,,,,201,99,ord-5d306236,,1.4.2,order created
+2026-12-26T00:42:23.567Z,req-42131dcb,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:23.619Z,req-42131dcb,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:42:23.623Z,req-42131dcb,order.finished,INFO,primary,,,,201,56,ord-317a8175,,1.4.2,order created
+2026-12-26T00:42:24.028Z,req-b1d5aa5f,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:24.099Z,req-b1d5aa5f,payment.approved,INFO,primary,payments,200,,,71,,,1.4.2,payment approved
+2026-12-26T00:42:24.102Z,req-b1d5aa5f,order.finished,INFO,primary,,,,201,74,ord-ff853025,,1.4.2,order created
+2026-12-26T00:42:24.551Z,req-f1909424,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:24.621Z,req-f1909424,payment.approved,INFO,primary,payments,200,,,70,,,1.4.2,payment approved
+2026-12-26T00:42:24.625Z,req-f1909424,order.finished,INFO,primary,,,,201,74,ord-b4ff1582,,1.4.2,order created
+2026-12-26T00:42:25.030Z,req-490a9c37,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:25.171Z,req-490a9c37,payment.approved,INFO,reserve,payments,200,,,141,,,1.4.2,payment approved
+2026-12-26T00:42:25.174Z,req-490a9c37,order.finished,INFO,reserve,,,,201,144,ord-71e5887b,,1.4.2,order created
+2026-12-26T00:42:25.549Z,req-af5cf1b4,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:25.666Z,req-af5cf1b4,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:42:25.669Z,req-af5cf1b4,order.finished,INFO,primary,,,,201,121,ord-9823519d,,1.4.2,order created
+2026-12-26T00:42:26.014Z,req-b6623fba,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:26.114Z,req-b6623fba,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:42:26.117Z,req-b6623fba,order.finished,INFO,primary,,,,201,103,ord-c7579253,,1.4.2,order created
+2026-12-26T00:42:26.507Z,req-9c924d4e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:26.560Z,req-9c924d4e,payment.approved,INFO,primary,payments,200,,,54,,,1.4.2,payment approved
+2026-12-26T00:42:26.564Z,req-9c924d4e,order.finished,INFO,primary,,,,201,58,ord-70207c48,,1.4.2,order created
+2026-12-26T00:42:27.049Z,req-5bf98763,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:27.131Z,req-5bf98763,payment.approved,INFO,reserve,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:42:27.135Z,req-5bf98763,order.finished,INFO,reserve,,,,201,86,ord-54576523,,1.4.2,order created
+2026-12-26T00:42:27.510Z,req-9ca7f3a3,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:27.563Z,req-9ca7f3a3,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:42:27.567Z,req-9ca7f3a3,order.finished,INFO,primary,,,,201,57,ord-ef3051c6,,1.4.2,order created
+2026-12-26T00:42:27.973Z,req-bfbfc450,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:28.063Z,req-bfbfc450,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:42:28.067Z,req-bfbfc450,order.finished,INFO,primary,,,,201,94,ord-267d9e24,,1.4.2,order created
+2026-12-26T00:42:28.457Z,req-ebb13746,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:28.550Z,req-ebb13746,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:42:28.554Z,req-ebb13746,order.finished,INFO,primary,,,,201,96,ord-103cea03,,1.4.2,order created
+2026-12-26T00:42:29.000Z,req-8876e034,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:29.173Z,req-8876e034,payment.approved,INFO,reserve,payments,200,,,174,,,1.4.2,payment approved
+2026-12-26T00:42:29.177Z,req-8876e034,order.finished,INFO,reserve,,,,201,178,ord-56b5a35c,,1.4.2,order created
+2026-12-26T00:42:29.551Z,req-623db335,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:29.653Z,req-623db335,payment.approved,INFO,primary,payments,200,,,101,,,1.4.2,payment approved
+2026-12-26T00:42:29.656Z,req-623db335,order.finished,INFO,primary,,,,201,105,ord-2fe89956,,1.4.2,order created
+2026-12-26T00:42:30.060Z,req-5d99a49a,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:30.130Z,req-5d99a49a,payment.approved,INFO,primary,payments,200,,,70,,,1.4.2,payment approved
+2026-12-26T00:42:30.133Z,req-5d99a49a,order.finished,INFO,primary,,,,201,73,ord-e9978d81,,1.4.2,order created
+2026-12-26T00:42:30.597Z,req-398a3aa5,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:30.688Z,req-398a3aa5,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:42:30.692Z,req-398a3aa5,order.finished,INFO,primary,,,,201,94,ord-509802a9,,1.4.2,order created
+2026-12-26T00:42:31.074Z,req-a0fd9e22,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:31.215Z,req-a0fd9e22,payment.approved,INFO,reserve,payments,200,,,141,,,1.4.2,payment approved
+2026-12-26T00:42:31.219Z,req-a0fd9e22,order.finished,INFO,reserve,,,,201,145,ord-87d9a25d,,1.4.2,order created
+2026-12-26T00:42:31.601Z,req-9d057b4b,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:31.647Z,req-9d057b4b,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:42:31.651Z,req-9d057b4b,order.finished,INFO,primary,,,,201,50,ord-57885feb,,1.4.2,order created
+2026-12-26T00:42:32.066Z,req-3bd5f052,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:32.187Z,req-3bd5f052,payment.approved,INFO,primary,payments,200,,,121,,,1.4.2,payment approved
+2026-12-26T00:42:32.191Z,req-3bd5f052,order.finished,INFO,primary,,,,201,124,ord-00105180,,1.4.2,order created
+2026-12-26T00:42:32.592Z,req-07dfaac8,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:42:32.596Z,req-07dfaac8,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:42:33.044Z,req-1f6af3da,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:33.133Z,req-1f6af3da,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:42:33.136Z,req-1f6af3da,order.finished,INFO,primary,,,,201,92,ord-d63d1f3a,,1.4.2,order created
+2026-12-26T00:42:33.512Z,req-113d4a3e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:33.659Z,req-113d4a3e,payment.approved,INFO,reserve,payments,200,,,147,,,1.4.2,payment approved
+2026-12-26T00:42:33.663Z,req-113d4a3e,order.finished,INFO,reserve,,,,201,152,ord-767f30c6,,1.4.2,order created
+2026-12-26T00:42:34.054Z,req-31dc9e9e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:34.128Z,req-31dc9e9e,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:42:34.132Z,req-31dc9e9e,order.finished,INFO,primary,,,,201,77,ord-7273ef54,,1.4.2,order created
+2026-12-26T00:42:34.533Z,req-28a7ebf4,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:34.629Z,req-28a7ebf4,payment.approved,INFO,primary,payments,200,,,95,,,1.4.2,payment approved
+2026-12-26T00:42:34.632Z,req-28a7ebf4,order.finished,INFO,primary,,,,201,99,ord-4e2bd676,,1.4.2,order created
+2026-12-26T00:42:35.016Z,req-90bf99f7,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:35.128Z,req-90bf99f7,payment.approved,INFO,primary,payments,200,,,112,,,1.4.2,payment approved
+2026-12-26T00:42:35.132Z,req-90bf99f7,order.finished,INFO,primary,,,,201,117,ord-062d9391,,1.4.2,order created
+2026-12-26T00:42:35.477Z,req-70d527b3,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:35.618Z,req-70d527b3,payment.approved,INFO,reserve,payments,200,,,141,,,1.4.2,payment approved
+2026-12-26T00:42:35.622Z,req-70d527b3,order.finished,INFO,reserve,,,,201,145,ord-e702bb9f,,1.4.2,order created
+2026-12-26T00:42:36.023Z,req-bdfd1d3a,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:36.136Z,req-bdfd1d3a,payment.approved,INFO,primary,payments,200,,,112,,,1.4.2,payment approved
+2026-12-26T00:42:36.139Z,req-bdfd1d3a,order.finished,INFO,primary,,,,201,116,ord-8e21f6fb,,1.4.2,order created
+2026-12-26T00:42:36.514Z,req-9cc1fd14,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:36.615Z,req-9cc1fd14,payment.approved,INFO,primary,payments,200,,,102,,,1.4.2,payment approved
+2026-12-26T00:42:36.619Z,req-9cc1fd14,order.finished,INFO,primary,,,,201,106,ord-ca4d0fd6,,1.4.2,order created
+2026-12-26T00:42:36.992Z,req-080314c0,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:37.073Z,req-080314c0,payment.approved,INFO,primary,payments,200,,,81,,,1.4.2,payment approved
+2026-12-26T00:42:37.076Z,req-080314c0,order.finished,INFO,primary,,,,201,85,ord-382b2078,,1.4.2,order created
+2026-12-26T00:42:37.518Z,req-f6b8c660,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:37.668Z,req-f6b8c660,payment.approved,INFO,reserve,payments,200,,,151,,,1.4.2,payment approved
+2026-12-26T00:42:37.673Z,req-f6b8c660,order.finished,INFO,reserve,,,,201,155,ord-de039065,,1.4.2,order created
+2026-12-26T00:42:38.064Z,req-e9113227,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:38.164Z,req-e9113227,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:42:38.168Z,req-e9113227,order.finished,INFO,primary,,,,201,104,ord-83664b45,,1.4.2,order created
+2026-12-26T00:42:38.620Z,req-4a1e84e5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:38.706Z,req-4a1e84e5,payment.approved,INFO,primary,payments,200,,,86,,,1.4.2,payment approved
+2026-12-26T00:42:38.710Z,req-4a1e84e5,order.finished,INFO,primary,,,,201,91,ord-2fbab7b9,,1.4.2,order created
+2026-12-26T00:42:39.116Z,req-b16db8a8,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:42:39.120Z,req-b16db8a8,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:42:39.589Z,req-ad922894,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:39.642Z,req-ad922894,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:42:39.645Z,req-ad922894,order.finished,INFO,primary,,,,201,56,ord-01c11003,,1.4.2,order created
+2026-12-26T00:42:40.103Z,req-e26c5969,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:40.274Z,req-e26c5969,payment.approved,INFO,reserve,payments,200,,,170,,,1.4.2,payment approved
+2026-12-26T00:42:40.277Z,req-e26c5969,order.finished,INFO,reserve,,,,201,174,ord-b91ce0b2,,1.4.2,order created
+2026-12-26T00:42:40.655Z,req-4a68fb73,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:40.719Z,req-4a68fb73,payment.approved,INFO,primary,payments,200,,,64,,,1.4.2,payment approved
+2026-12-26T00:42:40.723Z,req-4a68fb73,order.finished,INFO,primary,,,,201,68,ord-44e2692f,,1.4.2,order created
+2026-12-26T00:42:41.206Z,req-d14d752e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:41.249Z,req-d14d752e,payment.approved,INFO,primary,payments,200,,,43,,,1.4.2,payment approved
+2026-12-26T00:42:41.254Z,req-d14d752e,order.finished,INFO,primary,,,,201,47,ord-c430d200,,1.4.2,order created
+2026-12-26T00:42:41.759Z,req-606115cd,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:41.859Z,req-606115cd,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:42:41.863Z,req-606115cd,order.finished,INFO,primary,,,,201,104,ord-47304f92,,1.4.2,order created
+2026-12-26T00:42:42.292Z,req-d9977be4,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:42.390Z,req-d9977be4,payment.approved,INFO,reserve,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:42:42.394Z,req-d9977be4,order.finished,INFO,reserve,,,,201,102,ord-ce170455,,1.4.2,order created
+2026-12-26T00:42:42.786Z,req-feee5872,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:42.866Z,req-feee5872,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:42:42.870Z,req-feee5872,order.finished,INFO,primary,,,,201,84,ord-bf0c9805,,1.4.2,order created
+2026-12-26T00:42:43.285Z,req-9168cbef,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:43.364Z,req-9168cbef,payment.approved,INFO,primary,payments,200,,,78,,,1.4.2,payment approved
+2026-12-26T00:42:43.367Z,req-9168cbef,order.finished,INFO,primary,,,,201,82,ord-288bcefe,,1.4.2,order created
+2026-12-26T00:42:43.759Z,req-6f49aafd,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:43.804Z,req-6f49aafd,payment.approved,INFO,primary,payments,200,,,45,,,1.4.2,payment approved
+2026-12-26T00:42:43.809Z,req-6f49aafd,order.finished,INFO,primary,,,,201,50,ord-34b7116d,,1.4.2,order created
+2026-12-26T00:42:44.251Z,req-0548fa70,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:44.401Z,req-0548fa70,payment.approved,INFO,reserve,payments,200,,,150,,,1.4.2,payment approved
+2026-12-26T00:42:44.405Z,req-0548fa70,order.finished,INFO,reserve,,,,201,154,ord-00fbaf1c,,1.4.2,order created
+2026-12-26T00:42:44.704Z,req-2c7de986,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:44.768Z,req-2c7de986,payment.approved,INFO,primary,payments,200,,,64,,,1.4.2,payment approved
+2026-12-26T00:42:44.772Z,req-2c7de986,order.finished,INFO,primary,,,,201,68,ord-8fa7c731,,1.4.2,order created
+2026-12-26T00:42:45.183Z,req-fd735cc8,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:45.292Z,req-fd735cc8,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:42:45.295Z,req-fd735cc8,order.finished,INFO,primary,,,,201,112,ord-6dcb741e,,1.4.2,order created
+2026-12-26T00:42:45.672Z,req-5f3aafb2,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:45.725Z,req-5f3aafb2,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:42:45.729Z,req-5f3aafb2,order.finished,INFO,primary,,,,201,56,ord-c1627f4e,,1.4.2,order created
+2026-12-26T00:42:46.185Z,req-36b9e422,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:46.276Z,req-36b9e422,payment.approved,INFO,reserve,payments,200,,,91,,,1.4.2,payment approved
+2026-12-26T00:42:46.279Z,req-36b9e422,order.finished,INFO,reserve,,,,201,95,ord-e71bfe60,,1.4.2,order created
+2026-12-26T00:42:46.709Z,req-698fd892,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:46.806Z,req-698fd892,payment.approved,INFO,primary,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:42:46.810Z,req-698fd892,order.finished,INFO,primary,,,,201,101,ord-f51e72ec,,1.4.2,order created
+2026-12-26T00:42:47.245Z,req-20fd3e18,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:47.332Z,req-20fd3e18,payment.approved,INFO,primary,payments,200,,,87,,,1.4.2,payment approved
+2026-12-26T00:42:47.336Z,req-20fd3e18,order.finished,INFO,primary,,,,201,91,ord-773d0f2b,,1.4.2,order created
+2026-12-26T00:42:47.749Z,req-64953d0c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:47.845Z,req-64953d0c,payment.approved,INFO,primary,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:42:47.849Z,req-64953d0c,order.finished,INFO,primary,,,,201,100,ord-5a9b3123,,1.4.2,order created
+2026-12-26T00:42:48.238Z,req-2ea1a750,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:48.337Z,req-2ea1a750,payment.approved,INFO,reserve,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:42:48.341Z,req-2ea1a750,order.finished,INFO,reserve,,,,201,102,ord-9bfd1a8c,,1.4.2,order created
+2026-12-26T00:42:48.725Z,req-a5c73083,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:48.833Z,req-a5c73083,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:42:48.836Z,req-a5c73083,order.finished,INFO,primary,,,,201,111,ord-d7d80214,,1.4.2,order created
+2026-12-26T00:42:49.239Z,req-77328254,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:49.292Z,req-77328254,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:42:49.296Z,req-77328254,order.finished,INFO,primary,,,,201,57,ord-68feb01d,,1.4.2,order created
+2026-12-26T00:42:49.785Z,req-cd6f593b,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:49.903Z,req-cd6f593b,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:42:49.907Z,req-cd6f593b,order.finished,INFO,primary,,,,201,122,ord-ed5d5e27,,1.4.2,order created
+2026-12-26T00:42:50.244Z,req-33ae9e07,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:50.351Z,req-33ae9e07,payment.approved,INFO,reserve,payments,200,,,107,,,1.4.2,payment approved
+2026-12-26T00:42:50.355Z,req-33ae9e07,order.finished,INFO,reserve,,,,201,111,ord-d54c7b0f,,1.4.2,order created
+2026-12-26T00:42:50.712Z,req-445936ea,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:50.766Z,req-445936ea,payment.approved,INFO,primary,payments,200,,,54,,,1.4.2,payment approved
+2026-12-26T00:42:50.770Z,req-445936ea,order.finished,INFO,primary,,,,201,58,ord-84c3c4be,,1.4.2,order created
+2026-12-26T00:42:51.177Z,req-26b047a5,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:51.278Z,req-26b047a5,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:42:51.281Z,req-26b047a5,order.finished,INFO,primary,,,,201,104,ord-e0841976,,1.4.2,order created
+2026-12-26T00:42:51.677Z,req-eeb274a6,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:51.758Z,req-eeb274a6,payment.approved,INFO,primary,payments,200,,,81,,,1.4.2,payment approved
+2026-12-26T00:42:51.762Z,req-eeb274a6,order.finished,INFO,primary,,,,201,85,ord-bd9e1b4c,,1.4.2,order created
+2026-12-26T00:42:52.171Z,req-aba76cdc,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:52.255Z,req-aba76cdc,payment.approved,INFO,reserve,payments,200,,,84,,,1.4.2,payment approved
+2026-12-26T00:42:52.259Z,req-aba76cdc,order.finished,INFO,reserve,,,,201,88,ord-5b6b4cd4,,1.4.2,order created
+2026-12-26T00:42:52.633Z,req-746ab692,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:52.706Z,req-746ab692,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:42:52.710Z,req-746ab692,order.finished,INFO,primary,,,,201,77,ord-77468e48,,1.4.2,order created
+2026-12-26T00:42:53.114Z,req-14940838,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:53.205Z,req-14940838,payment.approved,INFO,primary,payments,200,,,91,,,1.4.2,payment approved
+2026-12-26T00:42:53.209Z,req-14940838,order.finished,INFO,primary,,,,201,95,ord-d5441afe,,1.4.2,order created
+2026-12-26T00:42:53.596Z,req-2571b2bc,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:53.667Z,req-2571b2bc,payment.approved,INFO,primary,payments,200,,,71,,,1.4.2,payment approved
+2026-12-26T00:42:53.671Z,req-2571b2bc,order.finished,INFO,primary,,,,201,75,ord-bf475a98,,1.4.2,order created
+2026-12-26T00:42:54.118Z,req-542d0102,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:54.223Z,req-542d0102,payment.approved,INFO,reserve,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:42:54.227Z,req-542d0102,order.finished,INFO,reserve,,,,201,109,ord-38fc86f6,,1.4.2,order created
+2026-12-26T00:42:54.610Z,req-f814a297,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:54.690Z,req-f814a297,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:42:54.694Z,req-f814a297,order.finished,INFO,primary,,,,201,85,ord-7690e3b4,,1.4.2,order created
+2026-12-26T00:42:55.119Z,req-6bfe5638,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:55.205Z,req-6bfe5638,payment.approved,INFO,primary,payments,200,,,87,,,1.4.2,payment approved
+2026-12-26T00:42:55.209Z,req-6bfe5638,order.finished,INFO,primary,,,,201,90,ord-a5c61e6a,,1.4.2,order created
+2026-12-26T00:42:55.665Z,req-3862e371,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:42:55.709Z,req-3862e371,payment.approved,INFO,primary,payments,200,,,43,,,1.4.2,payment approved
+2026-12-26T00:42:55.713Z,req-3862e371,order.finished,INFO,primary,,,,201,47,ord-8fb7d642,,1.4.2,order created
+2026-12-26T00:42:56.173Z,req-2acb377e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:56.326Z,req-2acb377e,payment.approved,INFO,reserve,payments,200,,,153,,,1.4.2,payment approved
+2026-12-26T00:42:56.330Z,req-2acb377e,order.finished,INFO,reserve,,,,201,157,ord-d0aba651,,1.4.2,order created
+2026-12-26T00:42:56.631Z,req-a79a104c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:56.722Z,req-a79a104c,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:42:56.726Z,req-a79a104c,order.finished,INFO,primary,,,,201,95,ord-13906720,,1.4.2,order created
+2026-12-26T00:42:57.174Z,req-bac72479,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:57.247Z,req-bac72479,payment.approved,INFO,primary,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:42:57.251Z,req-bac72479,order.finished,INFO,primary,,,,201,77,ord-d584c3a2,,1.4.2,order created
+2026-12-26T00:42:57.646Z,req-47899aa1,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:42:57.694Z,req-47899aa1,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:42:57.698Z,req-47899aa1,order.finished,INFO,primary,,,,201,52,ord-c87ed773,,1.4.2,order created
+2026-12-26T00:42:58.137Z,req-f459b8be,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:42:58.272Z,req-f459b8be,payment.approved,INFO,reserve,payments,200,,,135,,,1.4.2,payment approved
+2026-12-26T00:42:58.276Z,req-f459b8be,order.finished,INFO,reserve,,,,201,139,ord-e909bb09,,1.4.2,order created
+2026-12-26T00:42:58.628Z,req-e1267334,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:58.714Z,req-e1267334,payment.approved,INFO,primary,payments,200,,,86,,,1.4.2,payment approved
+2026-12-26T00:42:58.718Z,req-e1267334,order.finished,INFO,primary,,,,201,90,ord-91d40d55,,1.4.2,order created
+2026-12-26T00:42:59.159Z,req-8b61c3de,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:42:59.276Z,req-8b61c3de,payment.approved,INFO,primary,payments,200,,,116,,,1.4.2,payment approved
+2026-12-26T00:42:59.279Z,req-8b61c3de,order.finished,INFO,primary,,,,201,120,ord-81aebe0f,,1.4.2,order created
+2026-12-26T00:42:59.627Z,req-e7bb44f8,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:42:59.691Z,req-e7bb44f8,payment.approved,INFO,primary,payments,200,,,64,,,1.4.2,payment approved
+2026-12-26T00:42:59.695Z,req-e7bb44f8,order.finished,INFO,primary,,,,201,68,ord-641a4a08,,1.4.2,order created
+2026-12-26T00:43:00.176Z,req-491a57e7,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:00.285Z,req-491a57e7,payment.approved,INFO,reserve,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:43:00.290Z,req-491a57e7,order.finished,INFO,reserve,,,,201,113,ord-510373fb,,1.4.2,order created
+2026-12-26T00:43:00.685Z,req-30d5a0a5,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:00.761Z,req-30d5a0a5,payment.approved,INFO,primary,payments,200,,,76,,,1.4.2,payment approved
+2026-12-26T00:43:00.766Z,req-30d5a0a5,order.finished,INFO,primary,,,,201,81,ord-3b470c31,,1.4.2,order created
+2026-12-26T00:43:01.218Z,req-4ec335a5,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:01.276Z,req-4ec335a5,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:43:01.280Z,req-4ec335a5,order.finished,INFO,primary,,,,201,63,ord-810cc110,,1.4.2,order created
+2026-12-26T00:43:01.676Z,req-f01d82bc,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:01.778Z,req-f01d82bc,payment.approved,INFO,primary,payments,200,,,102,,,1.4.2,payment approved
+2026-12-26T00:43:01.782Z,req-f01d82bc,order.finished,INFO,primary,,,,201,106,ord-428ab294,,1.4.2,order created
+2026-12-26T00:43:02.153Z,req-e3e16f30,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:02.228Z,req-e3e16f30,payment.approved,INFO,reserve,payments,200,,,75,,,1.4.2,payment approved
+2026-12-26T00:43:02.232Z,req-e3e16f30,order.finished,INFO,reserve,,,,201,79,ord-a7704367,,1.4.2,order created
+2026-12-26T00:43:02.650Z,req-5f703cb5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:02.765Z,req-5f703cb5,payment.approved,INFO,primary,payments,200,,,115,,,1.4.2,payment approved
+2026-12-26T00:43:02.770Z,req-5f703cb5,order.finished,INFO,primary,,,,201,119,ord-789623a0,,1.4.2,order created
+2026-12-26T00:43:03.141Z,req-02db4757,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:03.214Z,req-02db4757,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:43:03.218Z,req-02db4757,order.finished,INFO,primary,,,,201,77,ord-fd3460f3,,1.4.2,order created
+2026-12-26T00:43:03.685Z,req-bdf91526,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:03.782Z,req-bdf91526,payment.approved,INFO,primary,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:43:03.785Z,req-bdf91526,order.finished,INFO,primary,,,,201,101,ord-cf8f03d4,,1.4.2,order created
+2026-12-26T00:43:04.241Z,req-568ed5f8,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:04.367Z,req-568ed5f8,payment.approved,INFO,reserve,payments,200,,,126,,,1.4.2,payment approved
+2026-12-26T00:43:04.370Z,req-568ed5f8,order.finished,INFO,reserve,,,,201,129,ord-4dca672b,,1.4.2,order created
+2026-12-26T00:43:04.758Z,req-f0ef8655,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:04.816Z,req-f0ef8655,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:43:04.820Z,req-f0ef8655,order.finished,INFO,primary,,,,201,62,ord-368bf60f,,1.4.2,order created
+2026-12-26T00:43:04.867Z,hw05-261226-0043,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:04.985Z,hw05-261226-0043,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:43:04.988Z,hw05-261226-0043,order.finished,INFO,primary,,,,201,121,ord-2ca1423e,,1.4.2,order created
+2026-12-26T00:43:05.304Z,req-6e2bcae5,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:05.360Z,req-6e2bcae5,payment.approved,INFO,primary,payments,200,,,56,,,1.4.2,payment approved
+2026-12-26T00:43:05.365Z,req-6e2bcae5,order.finished,INFO,primary,,,,201,61,ord-d0e620a2,,1.4.2,order created
+2026-12-26T00:43:05.799Z,req-3e35df0c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:05.966Z,req-3e35df0c,payment.approved,INFO,reserve,payments,200,,,166,,,1.4.2,payment approved
+2026-12-26T00:43:05.971Z,req-3e35df0c,order.finished,INFO,reserve,,,,201,172,ord-fd88222a,,1.4.2,order created
+2026-12-26T00:43:06.338Z,req-87753efd,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:06.445Z,req-87753efd,payment.approved,INFO,primary,payments,200,,,107,,,1.4.2,payment approved
+2026-12-26T00:43:06.449Z,req-87753efd,order.finished,INFO,primary,,,,201,111,ord-d8bd4984,,1.4.2,order created
+2026-12-26T00:43:06.805Z,req-6d4e5b6d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:06.891Z,req-6d4e5b6d,payment.approved,INFO,primary,payments,200,,,86,,,1.4.2,payment approved
+2026-12-26T00:43:06.895Z,req-6d4e5b6d,order.finished,INFO,primary,,,,201,90,ord-b143ee8d,,1.4.2,order created
+2026-12-26T00:43:07.354Z,req-488efc8f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:07.472Z,req-488efc8f,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:43:07.476Z,req-488efc8f,order.finished,INFO,primary,,,,201,122,ord-3ad0f615,,1.4.2,order created
+2026-12-26T00:43:07.826Z,req-a7674b10,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:07.934Z,req-a7674b10,payment.approved,INFO,reserve,payments,200,,,107,,,1.4.2,payment approved
+2026-12-26T00:43:07.937Z,req-a7674b10,order.finished,INFO,reserve,,,,201,111,ord-1e0cd35a,,1.4.2,order created
+2026-12-26T00:43:08.289Z,req-1ea66f32,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:08.333Z,req-1ea66f32,payment.approved,INFO,primary,payments,200,,,43,,,1.4.2,payment approved
+2026-12-26T00:43:08.336Z,req-1ea66f32,order.finished,INFO,primary,,,,201,47,ord-79e966c1,,1.4.2,order created
+2026-12-26T00:43:08.752Z,req-60057ae6,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:08.864Z,req-60057ae6,payment.approved,INFO,primary,payments,200,,,112,,,1.4.2,payment approved
+2026-12-26T00:43:08.867Z,req-60057ae6,order.finished,INFO,primary,,,,201,116,ord-7976917a,,1.4.2,order created
+2026-12-26T00:43:09.210Z,req-7f9e8b1f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:09.257Z,req-7f9e8b1f,payment.approved,INFO,primary,payments,200,,,47,,,1.4.2,payment approved
+2026-12-26T00:43:09.261Z,req-7f9e8b1f,order.finished,INFO,primary,,,,201,51,ord-14393428,,1.4.2,order created
+2026-12-26T00:43:09.726Z,req-8dd8bc63,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:09.827Z,req-8dd8bc63,payment.approved,INFO,reserve,payments,200,,,101,,,1.4.2,payment approved
+2026-12-26T00:43:09.831Z,req-8dd8bc63,order.finished,INFO,reserve,,,,201,105,ord-2fa7f519,,1.4.2,order created
+2026-12-26T00:43:10.236Z,req-09c01180,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:10.304Z,req-09c01180,payment.approved,INFO,primary,payments,200,,,68,,,1.4.2,payment approved
+2026-12-26T00:43:10.309Z,req-09c01180,order.finished,INFO,primary,,,,201,73,ord-9fbca3a2,,1.4.2,order created
+2026-12-26T00:43:10.725Z,req-35c8ddce,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:10.798Z,req-35c8ddce,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:43:10.802Z,req-35c8ddce,order.finished,INFO,primary,,,,201,77,ord-8da2affc,,1.4.2,order created
+2026-12-26T00:43:11.232Z,req-4b5f3aea,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:11.288Z,req-4b5f3aea,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:43:11.292Z,req-4b5f3aea,order.finished,INFO,primary,,,,201,61,ord-1d3e878e,,1.4.2,order created
+2026-12-26T00:43:11.760Z,req-b0451d20,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:11.850Z,req-b0451d20,payment.approved,INFO,reserve,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:43:11.854Z,req-b0451d20,order.finished,INFO,reserve,,,,201,94,ord-c8ead10a,,1.4.2,order created
+2026-12-26T00:43:12.297Z,req-6fc47c34,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:12.353Z,req-6fc47c34,payment.approved,INFO,primary,payments,200,,,55,,,1.4.2,payment approved
+2026-12-26T00:43:12.356Z,req-6fc47c34,order.finished,INFO,primary,,,,201,59,ord-11b5f20f,,1.4.2,order created
+2026-12-26T00:43:12.773Z,req-ae8c6476,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:12.843Z,req-ae8c6476,payment.approved,INFO,primary,payments,200,,,69,,,1.4.2,payment approved
+2026-12-26T00:43:12.847Z,req-ae8c6476,order.finished,INFO,primary,,,,201,74,ord-3c419cdb,,1.4.2,order created
+2026-12-26T00:43:13.251Z,req-d996cb1e,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:13.315Z,req-d996cb1e,payment.approved,INFO,primary,payments,200,,,64,,,1.4.2,payment approved
+2026-12-26T00:43:13.319Z,req-d996cb1e,order.finished,INFO,primary,,,,201,68,ord-241d329b,,1.4.2,order created
+2026-12-26T00:43:13.776Z,req-a3e1e687,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:13.912Z,req-a3e1e687,payment.approved,INFO,reserve,payments,200,,,136,,,1.4.2,payment approved
+2026-12-26T00:43:13.916Z,req-a3e1e687,order.finished,INFO,reserve,,,,201,139,ord-2a147fee,,1.4.2,order created
+2026-12-26T00:43:14.314Z,req-0a6d67b6,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:43:14.318Z,req-0a6d67b6,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:43:14.821Z,req-92bac9df,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:14.903Z,req-92bac9df,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:43:14.907Z,req-92bac9df,order.finished,INFO,primary,,,,201,86,ord-4095d4c4,,1.4.2,order created
+2026-12-26T00:43:15.321Z,req-e5832975,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:15.439Z,req-e5832975,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:43:15.443Z,req-e5832975,order.finished,INFO,primary,,,,201,122,ord-cd34f81f,,1.4.2,order created
+2026-12-26T00:43:15.788Z,req-b49ae4a9,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:15.864Z,req-b49ae4a9,payment.approved,INFO,primary,payments,200,,,76,,,1.4.2,payment approved
+2026-12-26T00:43:15.869Z,req-b49ae4a9,order.finished,INFO,primary,,,,201,81,ord-ab26303c,,1.4.2,order created
+2026-12-26T00:43:16.251Z,req-4b0e80f3,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:16.390Z,req-4b0e80f3,payment.approved,INFO,reserve,payments,200,,,138,,,1.4.2,payment approved
+2026-12-26T00:43:16.394Z,req-4b0e80f3,order.finished,INFO,reserve,,,,201,142,ord-7a797603,,1.4.2,order created
+2026-12-26T00:43:16.740Z,req-0a8c9097,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:16.791Z,req-0a8c9097,payment.approved,INFO,primary,payments,200,,,51,,,1.4.2,payment approved
+2026-12-26T00:43:16.795Z,req-0a8c9097,order.finished,INFO,primary,,,,201,55,ord-99d353af,,1.4.2,order created
+2026-12-26T00:43:17.196Z,req-e5ac889f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:17.284Z,req-e5ac889f,payment.approved,INFO,primary,payments,200,,,88,,,1.4.2,payment approved
+2026-12-26T00:43:17.288Z,req-e5ac889f,order.finished,INFO,primary,,,,201,92,ord-b17ee910,,1.4.2,order created
+2026-12-26T00:43:17.686Z,req-5f50e86d,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:17.735Z,req-5f50e86d,payment.approved,INFO,primary,payments,200,,,49,,,1.4.2,payment approved
+2026-12-26T00:43:17.738Z,req-5f50e86d,order.finished,INFO,primary,,,,201,53,ord-1c94e907,,1.4.2,order created
+2026-12-26T00:43:18.201Z,req-1d9553b3,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:18.292Z,req-1d9553b3,payment.approved,INFO,reserve,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:43:18.295Z,req-1d9553b3,order.finished,INFO,reserve,,,,201,94,ord-bb1de89c,,1.4.2,order created
+2026-12-26T00:43:18.701Z,req-1a8f4a85,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:18.751Z,req-1a8f4a85,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:43:18.755Z,req-1a8f4a85,order.finished,INFO,primary,,,,201,54,ord-c43776f8,,1.4.2,order created
+2026-12-26T00:43:19.255Z,req-043d9027,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:19.364Z,req-043d9027,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:43:19.368Z,req-043d9027,order.finished,INFO,primary,,,,201,113,ord-86e5db23,,1.4.2,order created
+2026-12-26T00:43:19.783Z,req-19a49863,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:19.877Z,req-19a49863,payment.approved,INFO,primary,payments,200,,,94,,,1.4.2,payment approved
+2026-12-26T00:43:19.881Z,req-19a49863,order.finished,INFO,primary,,,,201,98,ord-8c65c1fc,,1.4.2,order created
+2026-12-26T00:43:20.266Z,req-50461788,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:20.290Z,req-50461788,payment.rejected,ERROR,reserve,payments,401,invalid_token,,24,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:20.293Z,req-50461788,order.finished,ERROR,reserve,,,,502,27,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:20.749Z,req-5edfbd9d,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:20.857Z,req-5edfbd9d,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:43:20.861Z,req-5edfbd9d,order.finished,INFO,primary,,,,201,112,ord-cd23d1bd,,1.4.2,order created
+2026-12-26T00:43:21.283Z,req-b0a07004,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:21.334Z,req-b0a07004,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:43:21.338Z,req-b0a07004,order.finished,INFO,primary,,,,201,54,ord-c53de9d2,,1.4.2,order created
+2026-12-26T00:43:21.740Z,req-cca4a0ec,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:21.855Z,req-cca4a0ec,payment.approved,INFO,primary,payments,200,,,115,,,1.4.2,payment approved
+2026-12-26T00:43:21.860Z,req-cca4a0ec,order.finished,INFO,primary,,,,201,120,ord-f7c73e80,,1.4.2,order created
+2026-12-26T00:43:22.218Z,req-795d1552,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:22.254Z,req-795d1552,payment.rejected,ERROR,reserve,payments,401,invalid_token,,36,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:22.258Z,req-795d1552,order.finished,ERROR,reserve,,,,502,41,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:22.702Z,req-827a83f2,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:22.750Z,req-827a83f2,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:43:22.755Z,req-827a83f2,order.finished,INFO,primary,,,,201,53,ord-7315c553,,1.4.2,order created
+2026-12-26T00:43:23.248Z,req-fbd3d3b5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:23.294Z,req-fbd3d3b5,payment.approved,INFO,primary,payments,200,,,45,,,1.4.2,payment approved
+2026-12-26T00:43:23.298Z,req-fbd3d3b5,order.finished,INFO,primary,,,,201,50,ord-1e9b63c8,,1.4.2,order created
+2026-12-26T00:43:23.716Z,req-900acac4,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:23.772Z,req-900acac4,payment.approved,INFO,primary,payments,200,,,56,,,1.4.2,payment approved
+2026-12-26T00:43:23.777Z,req-900acac4,order.finished,INFO,primary,,,,201,61,ord-32592279,,1.4.2,order created
+2026-12-26T00:43:24.249Z,req-5e108727,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:24.278Z,req-5e108727,payment.rejected,ERROR,reserve,payments,401,invalid_token,,30,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:24.282Z,req-5e108727,order.finished,ERROR,reserve,,,,502,33,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:24.765Z,req-6ddd652a,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:24.826Z,req-6ddd652a,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:43:24.829Z,req-6ddd652a,order.finished,INFO,primary,,,,201,64,ord-8aeeaf9a,,1.4.2,order created
+2026-12-26T00:43:25.225Z,req-c5651312,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:25.319Z,req-c5651312,payment.approved,INFO,primary,payments,200,,,94,,,1.4.2,payment approved
+2026-12-26T00:43:25.323Z,req-c5651312,order.finished,INFO,primary,,,,201,98,ord-08b395e3,,1.4.2,order created
+2026-12-26T00:43:25.736Z,req-265fda18,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:25.811Z,req-265fda18,payment.approved,INFO,primary,payments,200,,,74,,,1.4.2,payment approved
+2026-12-26T00:43:25.814Z,req-265fda18,order.finished,INFO,primary,,,,201,78,ord-5d3ffb56,,1.4.2,order created
+2026-12-26T00:43:26.258Z,req-723b10d1,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:26.293Z,req-723b10d1,payment.rejected,ERROR,reserve,payments,401,invalid_token,,36,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:26.297Z,req-723b10d1,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:26.773Z,req-81c67399,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:26.849Z,req-81c67399,payment.approved,INFO,primary,payments,200,,,76,,,1.4.2,payment approved
+2026-12-26T00:43:26.852Z,req-81c67399,order.finished,INFO,primary,,,,201,80,ord-182cc0d7,,1.4.2,order created
+2026-12-26T00:43:27.316Z,req-4a9f32a0,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:27.406Z,req-4a9f32a0,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:43:27.409Z,req-4a9f32a0,order.finished,INFO,primary,,,,201,93,ord-432f0572,,1.4.2,order created
+2026-12-26T00:43:27.769Z,req-414b7da4,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:27.863Z,req-414b7da4,payment.approved,INFO,primary,payments,200,,,94,,,1.4.2,payment approved
+2026-12-26T00:43:27.867Z,req-414b7da4,order.finished,INFO,primary,,,,201,98,ord-a1d5985b,,1.4.2,order created
+2026-12-26T00:43:28.272Z,req-7539f79c,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:28.308Z,req-7539f79c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,35,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:28.312Z,req-7539f79c,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:28.821Z,req-b2002f56,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:28.901Z,req-b2002f56,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:43:28.905Z,req-b2002f56,order.finished,INFO,primary,,,,201,84,ord-0c39fa49,,1.4.2,order created
+2026-12-26T00:43:29.329Z,req-0c8e07a2,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:29.438Z,req-0c8e07a2,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:43:29.442Z,req-0c8e07a2,order.finished,INFO,primary,,,,201,113,ord-b21a5020,,1.4.2,order created
+2026-12-26T00:43:29.869Z,req-c6d452f9,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:29.963Z,req-c6d452f9,payment.approved,INFO,primary,payments,200,,,95,,,1.4.2,payment approved
+2026-12-26T00:43:29.967Z,req-c6d452f9,order.finished,INFO,primary,,,,201,98,ord-981f9c51,,1.4.2,order created
+2026-12-26T00:43:30.412Z,req-7e55a391,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:30.450Z,req-7e55a391,payment.rejected,ERROR,reserve,payments,401,invalid_token,,38,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:30.455Z,req-7e55a391,order.finished,ERROR,reserve,,,,502,43,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:30.883Z,req-571b4ebf,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:30.979Z,req-571b4ebf,payment.approved,INFO,primary,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:43:30.984Z,req-571b4ebf,order.finished,INFO,primary,,,,201,101,ord-85c833e0,,1.4.2,order created
+2026-12-26T00:43:31.427Z,req-5da65f60,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:31.519Z,req-5da65f60,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:43:31.523Z,req-5da65f60,order.finished,INFO,primary,,,,201,96,ord-104c2a08,,1.4.2,order created
+2026-12-26T00:43:31.932Z,req-f61c04b5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:31.993Z,req-f61c04b5,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:43:31.998Z,req-f61c04b5,order.finished,INFO,primary,,,,201,66,ord-4400c22b,,1.4.2,order created
+2026-12-26T00:43:32.435Z,req-fbdd3e7e,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:43:32.439Z,req-fbdd3e7e,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:43:32.980Z,req-42713c0f,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:33.003Z,req-42713c0f,payment.rejected,ERROR,reserve,payments,401,invalid_token,,23,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:33.006Z,req-42713c0f,order.finished,ERROR,reserve,,,,502,27,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:33.480Z,req-531c3614,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:33.552Z,req-531c3614,payment.approved,INFO,primary,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:43:33.555Z,req-531c3614,order.finished,INFO,primary,,,,201,75,ord-c3ca2f89,,1.4.2,order created
+2026-12-26T00:43:34.015Z,req-a935bdc0,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:34.120Z,req-a935bdc0,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:43:34.124Z,req-a935bdc0,order.finished,INFO,primary,,,,201,109,ord-b58b3e41,,1.4.2,order created
+2026-12-26T00:43:34.532Z,req-8edfd08f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:34.636Z,req-8edfd08f,payment.approved,INFO,primary,payments,200,,,104,,,1.4.2,payment approved
+2026-12-26T00:43:34.640Z,req-8edfd08f,order.finished,INFO,primary,,,,201,108,ord-179f633d,,1.4.2,order created
+2026-12-26T00:43:35.064Z,req-c66c8a8c,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:35.095Z,req-c66c8a8c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,31,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:35.099Z,req-c66c8a8c,order.finished,ERROR,reserve,,,,502,35,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:35.617Z,req-c7be2701,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:35.734Z,req-c7be2701,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:43:35.739Z,req-c7be2701,order.finished,INFO,primary,,,,201,122,ord-94732f7b,,1.4.2,order created
+2026-12-26T00:43:36.094Z,req-073eab5e,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:36.208Z,req-073eab5e,payment.approved,INFO,primary,payments,200,,,113,,,1.4.2,payment approved
+2026-12-26T00:43:36.212Z,req-073eab5e,order.finished,INFO,primary,,,,201,118,ord-7df6613e,,1.4.2,order created
+2026-12-26T00:43:36.596Z,req-4ff67825,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:36.678Z,req-4ff67825,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:43:36.682Z,req-4ff67825,order.finished,INFO,primary,,,,201,86,ord-b5343941,,1.4.2,order created
+2026-12-26T00:43:37.062Z,req-4af2e064,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:37.101Z,req-4af2e064,payment.rejected,ERROR,reserve,payments,401,invalid_token,,39,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:37.105Z,req-4af2e064,order.finished,ERROR,reserve,,,,502,43,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:37.603Z,req-5055e2fd,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:37.683Z,req-5055e2fd,payment.approved,INFO,primary,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:43:37.687Z,req-5055e2fd,order.finished,INFO,primary,,,,201,84,ord-2a7a582c,,1.4.2,order created
+2026-12-26T00:43:38.129Z,req-e1d15336,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:38.209Z,req-e1d15336,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:43:38.213Z,req-e1d15336,order.finished,INFO,primary,,,,201,84,ord-b4f4b956,,1.4.2,order created
+2026-12-26T00:43:38.614Z,req-43dd7c29,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:38.676Z,req-43dd7c29,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:43:38.680Z,req-43dd7c29,order.finished,INFO,primary,,,,201,66,ord-483f4d0d,,1.4.2,order created
+2026-12-26T00:43:39.157Z,req-ef595e16,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:39.189Z,req-ef595e16,payment.rejected,ERROR,reserve,payments,401,invalid_token,,32,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:39.193Z,req-ef595e16,order.finished,ERROR,reserve,,,,502,36,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:39.665Z,req-96b4363c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:39.783Z,req-96b4363c,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:43:39.787Z,req-96b4363c,order.finished,INFO,primary,,,,201,122,ord-ef710ff6,,1.4.2,order created
+2026-12-26T00:43:40.191Z,req-dc5f938a,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:40.290Z,req-dc5f938a,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:43:40.293Z,req-dc5f938a,order.finished,INFO,primary,,,,201,103,ord-9c490455,,1.4.2,order created
+2026-12-26T00:43:40.663Z,req-9649ee80,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:40.736Z,req-9649ee80,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:43:40.741Z,req-9649ee80,order.finished,INFO,primary,,,,201,77,ord-64323d8f,,1.4.2,order created
+2026-12-26T00:43:41.173Z,req-9dad7b43,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:41.207Z,req-9dad7b43,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:41.211Z,req-9dad7b43,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:41.653Z,req-da7f8424,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:41.752Z,req-da7f8424,payment.approved,INFO,primary,payments,200,,,98,,,1.4.2,payment approved
+2026-12-26T00:43:41.756Z,req-da7f8424,order.finished,INFO,primary,,,,201,102,ord-7bf719ea,,1.4.2,order created
+2026-12-26T00:43:42.105Z,req-92f435b2,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:42.190Z,req-92f435b2,payment.approved,INFO,primary,payments,200,,,85,,,1.4.2,payment approved
+2026-12-26T00:43:42.194Z,req-92f435b2,order.finished,INFO,primary,,,,201,90,ord-208bda56,,1.4.2,order created
+2026-12-26T00:43:42.597Z,req-335f2d8e,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:42.661Z,req-335f2d8e,payment.approved,INFO,primary,payments,200,,,64,,,1.4.2,payment approved
+2026-12-26T00:43:42.665Z,req-335f2d8e,order.finished,INFO,primary,,,,201,68,ord-fe1cd966,,1.4.2,order created
+2026-12-26T00:43:43.116Z,req-950f964f,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:43.143Z,req-950f964f,payment.rejected,ERROR,reserve,payments,401,invalid_token,,27,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:43.147Z,req-950f964f,order.finished,ERROR,reserve,,,,502,32,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:43.632Z,req-e80dc2ac,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:43.714Z,req-e80dc2ac,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:43:43.718Z,req-e80dc2ac,order.finished,INFO,primary,,,,201,86,ord-ba2ecc1f,,1.4.2,order created
+2026-12-26T00:43:44.143Z,req-7866cf2a,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:44.251Z,req-7866cf2a,payment.approved,INFO,primary,payments,200,,,107,,,1.4.2,payment approved
+2026-12-26T00:43:44.255Z,req-7866cf2a,order.finished,INFO,primary,,,,201,112,ord-596f305d,,1.4.2,order created
+2026-12-26T00:43:44.653Z,req-b8c652b3,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:44.706Z,req-b8c652b3,payment.approved,INFO,primary,payments,200,,,52,,,1.4.2,payment approved
+2026-12-26T00:43:44.709Z,req-b8c652b3,order.finished,INFO,primary,,,,201,57,ord-8b31c490,,1.4.2,order created
+2026-12-26T00:43:45.162Z,req-fa489536,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:45.198Z,req-fa489536,payment.rejected,ERROR,reserve,payments,401,invalid_token,,35,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:45.201Z,req-fa489536,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:45.659Z,req-ac73c91a,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:43:45.662Z,req-ac73c91a,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:43:46.168Z,req-90e425f9,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:46.259Z,req-90e425f9,payment.approved,INFO,primary,payments,200,,,91,,,1.4.2,payment approved
+2026-12-26T00:43:46.263Z,req-90e425f9,order.finished,INFO,primary,,,,201,95,ord-0be40986,,1.4.2,order created
+2026-12-26T00:43:46.686Z,req-47c48e40,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:46.741Z,req-47c48e40,payment.approved,INFO,primary,payments,200,,,55,,,1.4.2,payment approved
+2026-12-26T00:43:46.746Z,req-47c48e40,order.finished,INFO,primary,,,,201,60,ord-266d8cb3,,1.4.2,order created
+2026-12-26T00:43:47.176Z,req-d99b7284,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:47.293Z,req-d99b7284,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:43:47.297Z,req-d99b7284,order.finished,INFO,primary,,,,201,121,ord-45b80f8a,,1.4.2,order created
+2026-12-26T00:43:47.701Z,req-25f28a2c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:47.738Z,req-25f28a2c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,37,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:47.742Z,req-25f28a2c,order.finished,ERROR,reserve,,,,502,41,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:48.205Z,req-8e879f64,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:48.253Z,req-8e879f64,payment.approved,INFO,primary,payments,200,,,47,,,1.4.2,payment approved
+2026-12-26T00:43:48.257Z,req-8e879f64,order.finished,INFO,primary,,,,201,51,ord-364ab5c9,,1.4.2,order created
+2026-12-26T00:43:48.712Z,req-6ec5c669,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:48.778Z,req-6ec5c669,payment.approved,INFO,primary,payments,200,,,65,,,1.4.2,payment approved
+2026-12-26T00:43:48.782Z,req-6ec5c669,order.finished,INFO,primary,,,,201,70,ord-f7b6776a,,1.4.2,order created
+2026-12-26T00:43:49.260Z,req-f0e2cf66,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:49.360Z,req-f0e2cf66,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:43:49.364Z,req-f0e2cf66,order.finished,INFO,primary,,,,201,104,ord-31f3328e,,1.4.2,order created
+2026-12-26T00:43:49.764Z,req-92617833,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:43:49.768Z,req-92617833,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:43:50.224Z,req-bec0946b,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:50.268Z,req-bec0946b,payment.rejected,ERROR,reserve,payments,401,invalid_token,,44,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:50.272Z,req-bec0946b,order.finished,ERROR,reserve,,,,502,49,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:50.740Z,req-6e52efa3,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:50.784Z,req-6e52efa3,payment.approved,INFO,primary,payments,200,,,43,,,1.4.2,payment approved
+2026-12-26T00:43:50.788Z,req-6e52efa3,order.finished,INFO,primary,,,,201,48,ord-b0b8c33d,,1.4.2,order created
+2026-12-26T00:43:51.257Z,req-7048d5c6,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:51.310Z,req-7048d5c6,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:43:51.313Z,req-7048d5c6,order.finished,INFO,primary,,,,201,57,ord-1d69b298,,1.4.2,order created
+2026-12-26T00:43:51.797Z,req-97817946,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:51.882Z,req-97817946,payment.approved,INFO,primary,payments,200,,,85,,,1.4.2,payment approved
+2026-12-26T00:43:51.887Z,req-97817946,order.finished,INFO,primary,,,,201,90,ord-7136a37c,,1.4.2,order created
+2026-12-26T00:43:52.262Z,req-ec939809,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:52.285Z,req-ec939809,payment.rejected,ERROR,reserve,payments,401,invalid_token,,23,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:52.289Z,req-ec939809,order.finished,ERROR,reserve,,,,502,27,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:52.744Z,req-2b9b432d,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:52.858Z,req-2b9b432d,payment.approved,INFO,primary,payments,200,,,114,,,1.4.2,payment approved
+2026-12-26T00:43:52.862Z,req-2b9b432d,order.finished,INFO,primary,,,,201,118,ord-773f91f1,,1.4.2,order created
+2026-12-26T00:43:53.234Z,req-746ef7ec,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:53.312Z,req-746ef7ec,payment.approved,INFO,primary,payments,200,,,78,,,1.4.2,payment approved
+2026-12-26T00:43:53.316Z,req-746ef7ec,order.finished,INFO,primary,,,,201,81,ord-2209868b,,1.4.2,order created
+2026-12-26T00:43:53.716Z,req-9edc38e7,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:53.782Z,req-9edc38e7,payment.approved,INFO,primary,payments,200,,,66,,,1.4.2,payment approved
+2026-12-26T00:43:53.785Z,req-9edc38e7,order.finished,INFO,primary,,,,201,70,ord-cb5fd0c0,,1.4.2,order created
+2026-12-26T00:43:54.254Z,req-2f2beffb,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:43:54.290Z,req-2f2beffb,payment.rejected,ERROR,reserve,payments,401,invalid_token,,36,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:54.294Z,req-2f2beffb,order.finished,ERROR,reserve,,,,502,40,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:54.794Z,req-4b7291d9,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:54.855Z,req-4b7291d9,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:43:54.859Z,req-4b7291d9,order.finished,INFO,primary,,,,201,66,ord-7f254b2d,,1.4.2,order created
+2026-12-26T00:43:55.330Z,req-6ae9f76b,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:55.427Z,req-6ae9f76b,payment.approved,INFO,primary,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:43:55.432Z,req-6ae9f76b,order.finished,INFO,primary,,,,201,101,ord-6c4107b3,,1.4.2,order created
+2026-12-26T00:43:55.827Z,req-60a42541,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:55.889Z,req-60a42541,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:43:55.893Z,req-60a42541,order.finished,INFO,primary,,,,201,66,ord-46a7650b,,1.4.2,order created
+2026-12-26T00:43:56.346Z,req-c823f2e1,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:56.383Z,req-c823f2e1,payment.rejected,ERROR,reserve,payments,401,invalid_token,,37,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:56.387Z,req-c823f2e1,order.finished,ERROR,reserve,,,,502,41,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:56.816Z,req-fb0e1301,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:56.935Z,req-fb0e1301,payment.approved,INFO,primary,payments,200,,,119,,,1.4.2,payment approved
+2026-12-26T00:43:56.939Z,req-fb0e1301,order.finished,INFO,primary,,,,201,123,ord-843db381,,1.4.2,order created
+2026-12-26T00:43:57.334Z,req-1af1ac3e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:57.432Z,req-1af1ac3e,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:43:57.437Z,req-1af1ac3e,order.finished,INFO,primary,,,,201,103,ord-443c8705,,1.4.2,order created
+2026-12-26T00:43:57.791Z,req-72667043,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:57.838Z,req-72667043,payment.approved,INFO,primary,payments,200,,,47,,,1.4.2,payment approved
+2026-12-26T00:43:57.843Z,req-72667043,order.finished,INFO,primary,,,,201,52,ord-87830b7f,,1.4.2,order created
+2026-12-26T00:43:58.304Z,req-14d5fb5d,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:43:58.346Z,req-14d5fb5d,payment.rejected,ERROR,reserve,payments,401,invalid_token,,42,,,1.4.2,payment rejected by provider
+2026-12-26T00:43:58.350Z,req-14d5fb5d,order.finished,ERROR,reserve,,,,502,46,,,1.4.2,order failed: payment provider error
+2026-12-26T00:43:58.812Z,req-0a6414f8,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:43:58.883Z,req-0a6414f8,payment.approved,INFO,primary,payments,200,,,71,,,1.4.2,payment approved
+2026-12-26T00:43:58.886Z,req-0a6414f8,order.finished,INFO,primary,,,,201,74,ord-cfb4f514,,1.4.2,order created
+2026-12-26T00:43:59.285Z,req-ff13eced,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:43:59.333Z,req-ff13eced,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:43:59.337Z,req-ff13eced,order.finished,INFO,primary,,,,201,52,ord-685e9f04,,1.4.2,order created
+2026-12-26T00:43:59.825Z,req-87860bc7,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:43:59.874Z,req-87860bc7,payment.approved,INFO,primary,payments,200,,,49,,,1.4.2,payment approved
+2026-12-26T00:43:59.878Z,req-87860bc7,order.finished,INFO,primary,,,,201,53,ord-7d7d86aa,,1.4.2,order created
+2026-12-26T00:44:00.368Z,req-5fdfc577,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:00.394Z,req-5fdfc577,payment.rejected,ERROR,reserve,payments,401,invalid_token,,26,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:00.398Z,req-5fdfc577,order.finished,ERROR,reserve,,,,502,31,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:00.859Z,req-5c29e716,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:00.964Z,req-5c29e716,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:44:00.968Z,req-5c29e716,order.finished,INFO,primary,,,,201,109,ord-2b23f6cc,,1.4.2,order created
+2026-12-26T00:44:01.385Z,req-e053e43d,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:01.436Z,req-e053e43d,payment.approved,INFO,primary,payments,200,,,51,,,1.4.2,payment approved
+2026-12-26T00:44:01.440Z,req-e053e43d,order.finished,INFO,primary,,,,201,55,ord-b11b3507,,1.4.2,order created
+2026-12-26T00:44:01.921Z,req-1e75b961,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:02.008Z,req-1e75b961,payment.approved,INFO,primary,payments,200,,,87,,,1.4.2,payment approved
+2026-12-26T00:44:02.011Z,req-1e75b961,order.finished,INFO,primary,,,,201,91,ord-e433e074,,1.4.2,order created
+2026-12-26T00:44:02.399Z,req-090a22d2,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:02.439Z,req-090a22d2,payment.rejected,ERROR,reserve,payments,401,invalid_token,,40,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:02.444Z,req-090a22d2,order.finished,ERROR,reserve,,,,502,45,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:02.925Z,req-9a82c7f0,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:03.045Z,req-9a82c7f0,payment.approved,INFO,primary,payments,200,,,119,,,1.4.2,payment approved
+2026-12-26T00:44:03.049Z,req-9a82c7f0,order.finished,INFO,primary,,,,201,124,ord-b2adccf2,,1.4.2,order created
+2026-12-26T00:44:03.462Z,req-ebb91e08,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:03.563Z,req-ebb91e08,payment.approved,INFO,primary,payments,200,,,101,,,1.4.2,payment approved
+2026-12-26T00:44:03.566Z,req-ebb91e08,order.finished,INFO,primary,,,,201,104,ord-4b01552b,,1.4.2,order created
+2026-12-26T00:44:03.967Z,req-f3cbd186,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:04.088Z,req-f3cbd186,payment.approved,INFO,primary,payments,200,,,121,,,1.4.2,payment approved
+2026-12-26T00:44:04.092Z,req-f3cbd186,order.finished,INFO,primary,,,,201,125,ord-22f728b5,,1.4.2,order created
+2026-12-26T00:44:04.509Z,req-d4758b2d,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:04.552Z,req-d4758b2d,payment.rejected,ERROR,reserve,payments,401,invalid_token,,42,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:04.555Z,req-d4758b2d,order.finished,ERROR,reserve,,,,502,46,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:04.983Z,req-24d448a2,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:05.076Z,req-24d448a2,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:44:05.080Z,req-24d448a2,order.finished,INFO,primary,,,,201,97,ord-08b21a20,,1.4.2,order created
+2026-12-26T00:44:05.470Z,req-0095559f,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:05.519Z,req-0095559f,payment.approved,INFO,primary,payments,200,,,49,,,1.4.2,payment approved
+2026-12-26T00:44:05.523Z,req-0095559f,order.finished,INFO,primary,,,,201,54,ord-7ea93429,,1.4.2,order created
+2026-12-26T00:44:06.012Z,req-53dc5bc4,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:06.112Z,req-53dc5bc4,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:44:06.115Z,req-53dc5bc4,order.finished,INFO,primary,,,,201,104,ord-1f3d7af4,,1.4.2,order created
+2026-12-26T00:44:06.488Z,req-a992bce6,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:06.512Z,req-a992bce6,payment.rejected,ERROR,reserve,payments,401,invalid_token,,24,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:06.516Z,req-a992bce6,order.finished,ERROR,reserve,,,,502,28,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:06.943Z,req-475fb3f5,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:07.066Z,req-475fb3f5,payment.approved,INFO,primary,payments,200,,,124,,,1.4.2,payment approved
+2026-12-26T00:44:07.070Z,req-475fb3f5,order.finished,INFO,primary,,,,201,128,ord-7ff9a75a,,1.4.2,order created
+2026-12-26T00:44:07.406Z,req-4cc900a2,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:07.499Z,req-4cc900a2,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:44:07.503Z,req-4cc900a2,order.finished,INFO,primary,,,,201,97,ord-29349a75,,1.4.2,order created
+2026-12-26T00:44:07.855Z,req-0adb6d02,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:07.961Z,req-0adb6d02,payment.approved,INFO,primary,payments,200,,,106,,,1.4.2,payment approved
+2026-12-26T00:44:07.965Z,req-0adb6d02,order.finished,INFO,primary,,,,201,110,ord-a71b9486,,1.4.2,order created
+2026-12-26T00:44:08.321Z,req-4ae44348,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:08.358Z,req-4ae44348,payment.rejected,ERROR,reserve,payments,401,invalid_token,,38,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:08.362Z,req-4ae44348,order.finished,ERROR,reserve,,,,502,42,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:08.840Z,req-a4a92dc1,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:08.887Z,req-a4a92dc1,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:44:08.890Z,req-a4a92dc1,order.finished,INFO,primary,,,,201,50,ord-cb5e1576,,1.4.2,order created
+2026-12-26T00:44:09.363Z,req-ff0d3b92,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:09.452Z,req-ff0d3b92,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:44:09.456Z,req-ff0d3b92,order.finished,INFO,primary,,,,201,94,ord-cdeff015,,1.4.2,order created
+2026-12-26T00:44:09.820Z,req-c693b872,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:09.919Z,req-c693b872,payment.approved,INFO,primary,payments,200,,,98,,,1.4.2,payment approved
+2026-12-26T00:44:09.923Z,req-c693b872,order.finished,INFO,primary,,,,201,103,ord-f579bb12,,1.4.2,order created
+2026-12-26T00:44:10.327Z,req-e4a4bb6b,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:10.361Z,req-e4a4bb6b,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:10.365Z,req-e4a4bb6b,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:10.783Z,req-db81adc4,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:10.831Z,req-db81adc4,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:44:10.835Z,req-db81adc4,order.finished,INFO,primary,,,,201,52,ord-745fedb8,,1.4.2,order created
+2026-12-26T00:44:11.302Z,req-6130737d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:11.405Z,req-6130737d,payment.approved,INFO,primary,payments,200,,,103,,,1.4.2,payment approved
+2026-12-26T00:44:11.409Z,req-6130737d,order.finished,INFO,primary,,,,201,107,ord-15fc29da,,1.4.2,order created
+2026-12-26T00:44:11.775Z,req-e6bc0fbc,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:11.883Z,req-e6bc0fbc,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:44:11.886Z,req-e6bc0fbc,order.finished,INFO,primary,,,,201,112,ord-c47d54be,,1.4.2,order created
+2026-12-26T00:44:12.245Z,req-5b692465,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:12.276Z,req-5b692465,payment.rejected,ERROR,reserve,payments,401,invalid_token,,31,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:12.281Z,req-5b692465,order.finished,ERROR,reserve,,,,502,36,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:12.749Z,req-c9323d38,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:12.831Z,req-c9323d38,payment.approved,INFO,primary,payments,200,,,81,,,1.4.2,payment approved
+2026-12-26T00:44:12.836Z,req-c9323d38,order.finished,INFO,primary,,,,201,87,ord-d6247c7d,,1.4.2,order created
+2026-12-26T00:44:13.240Z,req-df1c8348,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:13.344Z,req-df1c8348,payment.approved,INFO,primary,payments,200,,,104,,,1.4.2,payment approved
+2026-12-26T00:44:13.349Z,req-df1c8348,order.finished,INFO,primary,,,,201,109,ord-63d92ea6,,1.4.2,order created
+2026-12-26T00:44:13.769Z,req-25c2ecbd,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:13.830Z,req-25c2ecbd,payment.approved,INFO,primary,payments,200,,,60,,,1.4.2,payment approved
+2026-12-26T00:44:13.834Z,req-25c2ecbd,order.finished,INFO,primary,,,,201,65,ord-4c779cf1,,1.4.2,order created
+2026-12-26T00:44:14.233Z,req-951a586d,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:14.271Z,req-951a586d,payment.rejected,ERROR,reserve,payments,401,invalid_token,,38,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:14.275Z,req-951a586d,order.finished,ERROR,reserve,,,,502,42,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:14.759Z,req-c1949b99,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:14.862Z,req-c1949b99,payment.approved,INFO,primary,payments,200,,,103,,,1.4.2,payment approved
+2026-12-26T00:44:14.866Z,req-c1949b99,order.finished,INFO,primary,,,,201,107,ord-ffd51c1b,,1.4.2,order created
+2026-12-26T00:44:15.299Z,req-44708cbe,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:15.381Z,req-44708cbe,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:44:15.384Z,req-44708cbe,order.finished,INFO,primary,,,,201,86,ord-22d31865,,1.4.2,order created
+2026-12-26T00:44:15.805Z,req-82be3cd9,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:15.914Z,req-82be3cd9,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:44:15.917Z,req-82be3cd9,order.finished,INFO,primary,,,,201,113,ord-a72d1607,,1.4.2,order created
+2026-12-26T00:44:16.329Z,req-fadec11c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:16.371Z,req-fadec11c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,42,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:16.376Z,req-fadec11c,order.finished,ERROR,reserve,,,,502,47,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:16.825Z,req-f9be393a,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:16.944Z,req-f9be393a,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:44:16.947Z,req-f9be393a,order.finished,INFO,primary,,,,201,122,ord-73f2d5b3,,1.4.2,order created
+2026-12-26T00:44:17.311Z,req-262ea80f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:17.420Z,req-262ea80f,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:44:17.424Z,req-262ea80f,order.finished,INFO,primary,,,,201,114,ord-ad06a32e,,1.4.2,order created
+2026-12-26T00:44:17.841Z,req-90f0e0f3,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:17.921Z,req-90f0e0f3,payment.approved,INFO,primary,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:44:17.924Z,req-90f0e0f3,order.finished,INFO,primary,,,,201,83,ord-18966ba1,,1.4.2,order created
+2026-12-26T00:44:18.317Z,req-92bb2a0c,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:18.364Z,req-92bb2a0c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,47,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:18.369Z,req-92bb2a0c,order.finished,ERROR,reserve,,,,502,52,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:18.839Z,req-9620b4f0,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:18.955Z,req-9620b4f0,payment.approved,INFO,primary,payments,200,,,116,,,1.4.2,payment approved
+2026-12-26T00:44:18.958Z,req-9620b4f0,order.finished,INFO,primary,,,,201,120,ord-bd520660,,1.4.2,order created
+2026-12-26T00:44:19.360Z,req-3fa9d1f9,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:19.457Z,req-3fa9d1f9,payment.approved,INFO,primary,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:44:19.461Z,req-3fa9d1f9,order.finished,INFO,primary,,,,201,101,ord-e4f5a90f,,1.4.2,order created
+2026-12-26T00:44:19.834Z,req-48ef8505,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:19.908Z,req-48ef8505,payment.approved,INFO,primary,payments,200,,,74,,,1.4.2,payment approved
+2026-12-26T00:44:19.913Z,req-48ef8505,order.finished,INFO,primary,,,,201,79,ord-c9fdddd2,,1.4.2,order created
+2026-12-26T00:44:20.342Z,req-2d14ea7a,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:20.376Z,req-2d14ea7a,payment.rejected,ERROR,reserve,payments,401,invalid_token,,33,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:20.380Z,req-2d14ea7a,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:20.835Z,req-0022cf2a,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:20.940Z,req-0022cf2a,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:44:20.945Z,req-0022cf2a,order.finished,INFO,primary,,,,201,110,ord-3bfc1dfc,,1.4.2,order created
+2026-12-26T00:44:21.397Z,req-033db8b4,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:21.445Z,req-033db8b4,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:44:21.450Z,req-033db8b4,order.finished,INFO,primary,,,,201,53,ord-c895fd3a,,1.4.2,order created
+2026-12-26T00:44:21.931Z,req-851f0890,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:22.054Z,req-851f0890,payment.approved,INFO,primary,payments,200,,,123,,,1.4.2,payment approved
+2026-12-26T00:44:22.059Z,req-851f0890,order.finished,INFO,primary,,,,201,128,ord-6ee39a7c,,1.4.2,order created
+2026-12-26T00:44:22.406Z,req-55a2c7bc,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:22.430Z,req-55a2c7bc,payment.rejected,ERROR,reserve,payments,401,invalid_token,,24,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:22.435Z,req-55a2c7bc,order.finished,ERROR,reserve,,,,502,29,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:22.917Z,req-2fbcf6be,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:23.008Z,req-2fbcf6be,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:44:23.014Z,req-2fbcf6be,order.finished,INFO,primary,,,,201,97,ord-865cd58f,,1.4.2,order created
+2026-12-26T00:44:23.373Z,req-98ed6672,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:23.470Z,req-98ed6672,payment.approved,INFO,primary,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:44:23.473Z,req-98ed6672,order.finished,INFO,primary,,,,201,100,ord-fdb52fdf,,1.4.2,order created
+2026-12-26T00:44:23.903Z,req-e2c5e9b3,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:23.998Z,req-e2c5e9b3,payment.approved,INFO,primary,payments,200,,,95,,,1.4.2,payment approved
+2026-12-26T00:44:24.001Z,req-e2c5e9b3,order.finished,INFO,primary,,,,201,99,ord-44100e99,,1.4.2,order created
+2026-12-26T00:44:24.380Z,req-df9953db,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:44:24.384Z,req-df9953db,order.finished,WARN,,,,validation_failed,400,4,,,1.4.2,order rejected: invalid request
+2026-12-26T00:44:24.896Z,req-12f2f3b4,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:24.930Z,req-12f2f3b4,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:24.935Z,req-12f2f3b4,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:25.401Z,req-b7cdd511,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:25.456Z,req-b7cdd511,payment.approved,INFO,primary,payments,200,,,54,,,1.4.2,payment approved
+2026-12-26T00:44:25.459Z,req-b7cdd511,order.finished,INFO,primary,,,,201,58,ord-f40dc039,,1.4.2,order created
+2026-12-26T00:44:25.918Z,req-eb43ef39,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:25.966Z,req-eb43ef39,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:44:25.971Z,req-eb43ef39,order.finished,INFO,primary,,,,201,53,ord-6b208eec,,1.4.2,order created
+2026-12-26T00:44:26.440Z,req-901bf437,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:26.529Z,req-901bf437,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:44:26.534Z,req-901bf437,order.finished,INFO,primary,,,,201,94,ord-25872f73,,1.4.2,order created
+2026-12-26T00:44:26.971Z,req-90213af6,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:27.006Z,req-90213af6,payment.rejected,ERROR,reserve,payments,401,invalid_token,,35,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:27.010Z,req-90213af6,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:27.523Z,req-235da83b,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:27.580Z,req-235da83b,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:44:27.584Z,req-235da83b,order.finished,INFO,primary,,,,201,61,ord-ba7b29e8,,1.4.2,order created
+2026-12-26T00:44:27.975Z,req-325a4581,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:28.063Z,req-325a4581,payment.approved,INFO,primary,payments,200,,,87,,,1.4.2,payment approved
+2026-12-26T00:44:28.068Z,req-325a4581,order.finished,INFO,primary,,,,201,92,ord-a2a820d5,,1.4.2,order created
+2026-12-26T00:44:28.476Z,req-6767f89d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:28.542Z,req-6767f89d,payment.approved,INFO,primary,payments,200,,,65,,,1.4.2,payment approved
+2026-12-26T00:44:28.545Z,req-6767f89d,order.finished,INFO,primary,,,,201,69,ord-b5e87247,,1.4.2,order created
+2026-12-26T00:44:29.015Z,req-124a84f7,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:29.051Z,req-124a84f7,payment.rejected,ERROR,reserve,payments,401,invalid_token,,36,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:29.055Z,req-124a84f7,order.finished,ERROR,reserve,,,,502,40,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:29.502Z,req-ec221687,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:29.579Z,req-ec221687,payment.approved,INFO,primary,payments,200,,,77,,,1.4.2,payment approved
+2026-12-26T00:44:29.584Z,req-ec221687,order.finished,INFO,primary,,,,201,82,ord-e03c0406,,1.4.2,order created
+2026-12-26T00:44:30.039Z,req-1a7ff5ea,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:30.128Z,req-1a7ff5ea,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:44:30.133Z,req-1a7ff5ea,order.finished,INFO,primary,,,,201,94,ord-b2c58bac,,1.4.2,order created
+2026-12-26T00:44:30.594Z,req-f5ad24ea,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:30.713Z,req-f5ad24ea,payment.approved,INFO,primary,payments,200,,,119,,,1.4.2,payment approved
+2026-12-26T00:44:30.717Z,req-f5ad24ea,order.finished,INFO,primary,,,,201,123,ord-1fd78c09,,1.4.2,order created
+2026-12-26T00:44:31.135Z,req-1b67b859,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:31.183Z,req-1b67b859,payment.rejected,ERROR,reserve,payments,401,invalid_token,,48,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:31.187Z,req-1b67b859,order.finished,ERROR,reserve,,,,502,51,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:31.632Z,req-6492a529,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:31.740Z,req-6492a529,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:44:31.743Z,req-6492a529,order.finished,INFO,primary,,,,201,112,ord-5bda7cef,,1.4.2,order created
+2026-12-26T00:44:32.134Z,req-630e851e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:32.231Z,req-630e851e,payment.approved,INFO,primary,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:44:32.235Z,req-630e851e,order.finished,INFO,primary,,,,201,101,ord-7141a52f,,1.4.2,order created
+2026-12-26T00:44:32.671Z,req-ece9f814,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:32.718Z,req-ece9f814,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:44:32.723Z,req-ece9f814,order.finished,INFO,primary,,,,201,53,ord-31c3bcf0,,1.4.2,order created
+2026-12-26T00:44:33.150Z,req-c372b5b5,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:33.193Z,req-c372b5b5,payment.rejected,ERROR,reserve,payments,401,invalid_token,,43,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:33.196Z,req-c372b5b5,order.finished,ERROR,reserve,,,,502,47,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:33.695Z,req-8836406c,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:33.743Z,req-8836406c,payment.approved,INFO,primary,payments,200,,,47,,,1.4.2,payment approved
+2026-12-26T00:44:33.747Z,req-8836406c,order.finished,INFO,primary,,,,201,52,ord-52549e48,,1.4.2,order created
+2026-12-26T00:44:34.220Z,req-4e80b810,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:34.319Z,req-4e80b810,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:44:34.324Z,req-4e80b810,order.finished,INFO,primary,,,,201,104,ord-4a493bff,,1.4.2,order created
+2026-12-26T00:44:34.689Z,req-9e3d0996,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:34.789Z,req-9e3d0996,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:44:34.793Z,req-9e3d0996,order.finished,INFO,primary,,,,201,104,ord-91f10c22,,1.4.2,order created
+2026-12-26T00:44:35.181Z,req-33c0bfe1,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:35.223Z,req-33c0bfe1,payment.rejected,ERROR,reserve,payments,401,invalid_token,,42,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:35.228Z,req-33c0bfe1,order.finished,ERROR,reserve,,,,502,47,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:35.699Z,req-b19edb8c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:35.745Z,req-b19edb8c,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:44:35.749Z,req-b19edb8c,order.finished,INFO,primary,,,,201,50,ord-c5a8b519,,1.4.2,order created
+2026-12-26T00:44:36.204Z,req-bef14868,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:36.276Z,req-bef14868,payment.approved,INFO,primary,payments,200,,,71,,,1.4.2,payment approved
+2026-12-26T00:44:36.280Z,req-bef14868,order.finished,INFO,primary,,,,201,76,ord-6ba0f358,,1.4.2,order created
+2026-12-26T00:44:36.680Z,req-02234843,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:36.758Z,req-02234843,payment.approved,INFO,primary,payments,200,,,77,,,1.4.2,payment approved
+2026-12-26T00:44:36.763Z,req-02234843,order.finished,INFO,primary,,,,201,83,ord-e421f524,,1.4.2,order created
+2026-12-26T00:44:37.191Z,req-d2455a03,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:37.228Z,req-d2455a03,payment.rejected,ERROR,reserve,payments,401,invalid_token,,37,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:37.232Z,req-d2455a03,order.finished,ERROR,reserve,,,,502,41,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:37.660Z,req-41c5b31a,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:37.735Z,req-41c5b31a,payment.approved,INFO,primary,payments,200,,,74,,,1.4.2,payment approved
+2026-12-26T00:44:37.740Z,req-41c5b31a,order.finished,INFO,primary,,,,201,80,ord-49fb0e69,,1.4.2,order created
+2026-12-26T00:44:38.199Z,req-1b8d8e3b,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:38.250Z,req-1b8d8e3b,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:44:38.253Z,req-1b8d8e3b,order.finished,INFO,primary,,,,201,54,ord-49245101,,1.4.2,order created
+2026-12-26T00:44:38.650Z,req-870df6c1,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:38.716Z,req-870df6c1,payment.approved,INFO,primary,payments,200,,,66,,,1.4.2,payment approved
+2026-12-26T00:44:38.721Z,req-870df6c1,order.finished,INFO,primary,,,,201,70,ord-6441e9f8,,1.4.2,order created
+2026-12-26T00:44:39.182Z,req-f319745f,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:39.216Z,req-f319745f,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:39.220Z,req-f319745f,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:39.729Z,req-ba224a07,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:39.778Z,req-ba224a07,payment.approved,INFO,primary,payments,200,,,49,,,1.4.2,payment approved
+2026-12-26T00:44:39.783Z,req-ba224a07,order.finished,INFO,primary,,,,201,54,ord-ea263d6a,,1.4.2,order created
+2026-12-26T00:44:40.259Z,req-5d0befeb,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:40.320Z,req-5d0befeb,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:44:40.323Z,req-5d0befeb,order.finished,INFO,primary,,,,201,64,ord-5d358a9b,,1.4.2,order created
+2026-12-26T00:44:40.794Z,req-51bd3fea,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:40.910Z,req-51bd3fea,payment.approved,INFO,primary,payments,200,,,116,,,1.4.2,payment approved
+2026-12-26T00:44:40.914Z,req-51bd3fea,order.finished,INFO,primary,,,,201,120,ord-c9f8a71a,,1.4.2,order created
+2026-12-26T00:44:41.291Z,req-b59f06c5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:41.326Z,req-b59f06c5,payment.rejected,ERROR,reserve,payments,401,invalid_token,,35,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:41.331Z,req-b59f06c5,order.finished,ERROR,reserve,,,,502,41,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:41.825Z,req-bdca21fb,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:41.874Z,req-bdca21fb,payment.approved,INFO,primary,payments,200,,,49,,,1.4.2,payment approved
+2026-12-26T00:44:41.879Z,req-bdca21fb,order.finished,INFO,primary,,,,201,54,ord-e0f7f9f8,,1.4.2,order created
+2026-12-26T00:44:42.362Z,req-94c3aee4,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:42.487Z,req-94c3aee4,payment.approved,INFO,primary,payments,200,,,125,,,1.4.2,payment approved
+2026-12-26T00:44:42.491Z,req-94c3aee4,order.finished,INFO,primary,,,,201,129,ord-a0084424,,1.4.2,order created
+2026-12-26T00:44:42.914Z,req-dcfa18f6,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:43.006Z,req-dcfa18f6,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:44:43.010Z,req-dcfa18f6,order.finished,INFO,primary,,,,201,96,ord-2329966b,,1.4.2,order created
+2026-12-26T00:44:43.423Z,req-fb62ed08,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:43.454Z,req-fb62ed08,payment.rejected,ERROR,reserve,payments,401,invalid_token,,31,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:43.459Z,req-fb62ed08,order.finished,ERROR,reserve,,,,502,36,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:43.932Z,req-31996f7c,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:44.015Z,req-31996f7c,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:44:44.019Z,req-31996f7c,order.finished,INFO,primary,,,,201,87,ord-2d56f98a,,1.4.2,order created
+2026-12-26T00:44:44.440Z,req-bc1e7260,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:44.489Z,req-bc1e7260,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:44:44.493Z,req-bc1e7260,order.finished,INFO,primary,,,,201,53,ord-54514003,,1.4.2,order created
+2026-12-26T00:44:44.945Z,req-d3fa1764,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:45.025Z,req-d3fa1764,payment.approved,INFO,primary,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:44:45.031Z,req-d3fa1764,order.finished,INFO,primary,,,,201,85,ord-b1955c2d,,1.4.2,order created
+2026-12-26T00:44:45.437Z,req-40b4c769,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:45.471Z,req-40b4c769,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:45.474Z,req-40b4c769,order.finished,ERROR,reserve,,,,502,37,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:45.894Z,req-3cd7c883,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:46.014Z,req-3cd7c883,payment.approved,INFO,primary,payments,200,,,120,,,1.4.2,payment approved
+2026-12-26T00:44:46.017Z,req-3cd7c883,order.finished,INFO,primary,,,,201,123,ord-c466d50a,,1.4.2,order created
+2026-12-26T00:44:46.387Z,req-ee441bd2,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:46.454Z,req-ee441bd2,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:44:46.458Z,req-ee441bd2,order.finished,INFO,primary,,,,201,71,ord-141f3845,,1.4.2,order created
+2026-12-26T00:44:46.862Z,req-31368a2a,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:46.950Z,req-31368a2a,payment.approved,INFO,primary,payments,200,,,88,,,1.4.2,payment approved
+2026-12-26T00:44:46.954Z,req-31368a2a,order.finished,INFO,primary,,,,201,92,ord-94ea4d9c,,1.4.2,order created
+2026-12-26T00:44:47.382Z,req-face5f51,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:47.410Z,req-face5f51,payment.rejected,ERROR,reserve,payments,401,invalid_token,,28,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:47.415Z,req-face5f51,order.finished,ERROR,reserve,,,,502,33,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:47.876Z,req-6276bea4,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:47.945Z,req-6276bea4,payment.approved,INFO,primary,payments,200,,,68,,,1.4.2,payment approved
+2026-12-26T00:44:47.950Z,req-6276bea4,order.finished,INFO,primary,,,,201,74,ord-c9f02a5b,,1.4.2,order created
+2026-12-26T00:44:48.389Z,req-e3fdc44e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:48.435Z,req-e3fdc44e,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:44:48.440Z,req-e3fdc44e,order.finished,INFO,primary,,,,201,51,ord-732844f2,,1.4.2,order created
+2026-12-26T00:44:48.861Z,req-7bf2becb,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:48.939Z,req-7bf2becb,payment.approved,INFO,primary,payments,200,,,78,,,1.4.2,payment approved
+2026-12-26T00:44:48.943Z,req-7bf2becb,order.finished,INFO,primary,,,,201,82,ord-8d308916,,1.4.2,order created
+2026-12-26T00:44:49.320Z,req-b8698846,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:49.341Z,req-b8698846,payment.rejected,ERROR,reserve,payments,401,invalid_token,,21,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:49.345Z,req-b8698846,order.finished,ERROR,reserve,,,,502,25,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:49.825Z,req-9dac1630,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:49.897Z,req-9dac1630,payment.approved,INFO,primary,payments,200,,,71,,,1.4.2,payment approved
+2026-12-26T00:44:49.900Z,req-9dac1630,order.finished,INFO,primary,,,,201,75,ord-b6ec420f,,1.4.2,order created
+2026-12-26T00:44:50.301Z,req-f931e343,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:50.385Z,req-f931e343,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:44:50.390Z,req-f931e343,order.finished,INFO,primary,,,,201,89,ord-248a2d7c,,1.4.2,order created
+2026-12-26T00:44:50.786Z,req-942aa781,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:50.897Z,req-942aa781,payment.approved,INFO,primary,payments,200,,,111,,,1.4.2,payment approved
+2026-12-26T00:44:50.901Z,req-942aa781,order.finished,INFO,primary,,,,201,116,ord-e7966b1d,,1.4.2,order created
+2026-12-26T00:44:51.285Z,req-5c9a0517,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:51.315Z,req-5c9a0517,payment.rejected,ERROR,reserve,payments,401,invalid_token,,30,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:51.320Z,req-5c9a0517,order.finished,ERROR,reserve,,,,502,35,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:51.806Z,req-2558ff1f,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:51.852Z,req-2558ff1f,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:44:51.857Z,req-2558ff1f,order.finished,INFO,primary,,,,201,51,ord-3c898c24,,1.4.2,order created
+2026-12-26T00:44:52.264Z,req-3c77647a,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:52.336Z,req-3c77647a,payment.approved,INFO,primary,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:44:52.340Z,req-3c77647a,order.finished,INFO,primary,,,,201,76,ord-5fa784d5,,1.4.2,order created
+2026-12-26T00:44:52.717Z,req-d1e096fd,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:52.784Z,req-d1e096fd,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:44:52.788Z,req-d1e096fd,order.finished,INFO,primary,,,,201,71,ord-c335f7a4,,1.4.2,order created
+2026-12-26T00:44:53.212Z,req-8dda245c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:53.244Z,req-8dda245c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,32,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:53.247Z,req-8dda245c,order.finished,ERROR,reserve,,,,502,36,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:53.745Z,req-da6cc828,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:53.868Z,req-da6cc828,payment.approved,INFO,primary,payments,200,,,122,,,1.4.2,payment approved
+2026-12-26T00:44:53.872Z,req-da6cc828,order.finished,INFO,primary,,,,201,126,ord-bd2bfbd5,,1.4.2,order created
+2026-12-26T00:44:54.267Z,req-8f37a85b,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:54.344Z,req-8f37a85b,payment.approved,INFO,primary,payments,200,,,77,,,1.4.2,payment approved
+2026-12-26T00:44:54.348Z,req-8f37a85b,order.finished,INFO,primary,,,,201,81,ord-6c416110,,1.4.2,order created
+2026-12-26T00:44:54.771Z,req-6163b7b7,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:44:54.817Z,req-6163b7b7,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:44:54.821Z,req-6163b7b7,order.finished,INFO,primary,,,,201,51,ord-e918ab64,,1.4.2,order created
+2026-12-26T00:44:55.320Z,req-7ba6c178,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:55.366Z,req-7ba6c178,payment.rejected,ERROR,reserve,payments,401,invalid_token,,46,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:55.371Z,req-7ba6c178,order.finished,ERROR,reserve,,,,502,51,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:55.873Z,req-ede2b6d9,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:55.931Z,req-ede2b6d9,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:44:55.935Z,req-ede2b6d9,order.finished,INFO,primary,,,,201,62,ord-5f8dc6b4,,1.4.2,order created
+2026-12-26T00:44:56.333Z,req-ad46cb07,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:44:56.450Z,req-ad46cb07,payment.approved,INFO,primary,payments,200,,,116,,,1.4.2,payment approved
+2026-12-26T00:44:56.454Z,req-ad46cb07,order.finished,INFO,primary,,,,201,121,ord-6273312d,,1.4.2,order created
+2026-12-26T00:44:56.812Z,req-7bceefcc,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:56.862Z,req-7bceefcc,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:44:56.866Z,req-7bceefcc,order.finished,INFO,primary,,,,201,55,ord-bf35b3b7,,1.4.2,order created
+2026-12-26T00:44:57.328Z,req-78f7f422,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:57.362Z,req-78f7f422,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:57.367Z,req-78f7f422,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:57.824Z,req-80931ac0,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:57.886Z,req-80931ac0,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:44:57.890Z,req-80931ac0,order.finished,INFO,primary,,,,201,66,ord-991acb1b,,1.4.2,order created
+2026-12-26T00:44:58.295Z,req-b9ffea34,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:44:58.376Z,req-b9ffea34,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:44:58.380Z,req-b9ffea34,order.finished,INFO,primary,,,,201,86,ord-975e4c2c,,1.4.2,order created
+2026-12-26T00:44:58.746Z,req-7aa4ede9,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:58.819Z,req-7aa4ede9,payment.approved,INFO,primary,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:44:58.822Z,req-7aa4ede9,order.finished,INFO,primary,,,,201,76,ord-534bdf01,,1.4.2,order created
+2026-12-26T00:44:59.272Z,req-dc181d87,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:44:59.301Z,req-dc181d87,payment.rejected,ERROR,reserve,payments,401,invalid_token,,29,,,1.4.2,payment rejected by provider
+2026-12-26T00:44:59.306Z,req-dc181d87,order.finished,ERROR,reserve,,,,502,33,,,1.4.2,order failed: payment provider error
+2026-12-26T00:44:59.781Z,req-d8a7784e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:44:59.868Z,req-d8a7784e,payment.approved,INFO,primary,payments,200,,,87,,,1.4.2,payment approved
+2026-12-26T00:44:59.873Z,req-d8a7784e,order.finished,INFO,primary,,,,201,92,ord-a9700bdd,,1.4.2,order created
+2026-12-26T00:45:00.262Z,req-414f7788,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:00.371Z,req-414f7788,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:45:00.375Z,req-414f7788,order.finished,INFO,primary,,,,201,113,ord-c4ffdc78,,1.4.2,order created
+2026-12-26T00:45:00.792Z,req-3b71b980,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:00.914Z,req-3b71b980,payment.approved,INFO,primary,payments,200,,,122,,,1.4.2,payment approved
+2026-12-26T00:45:00.918Z,req-3b71b980,order.finished,INFO,primary,,,,201,126,ord-19073519,,1.4.2,order created
+2026-12-26T00:45:01.266Z,req-64b91ebc,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:01.306Z,req-64b91ebc,payment.rejected,ERROR,reserve,payments,401,invalid_token,,40,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:01.310Z,req-64b91ebc,order.finished,ERROR,reserve,,,,502,44,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:01.764Z,req-6d8c3f5f,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:01.870Z,req-6d8c3f5f,payment.approved,INFO,primary,payments,200,,,106,,,1.4.2,payment approved
+2026-12-26T00:45:01.874Z,req-6d8c3f5f,order.finished,INFO,primary,,,,201,110,ord-e5bd0a60,,1.4.2,order created
+2026-12-26T00:45:02.215Z,req-bf0036be,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:02.269Z,req-bf0036be,payment.approved,INFO,primary,payments,200,,,54,,,1.4.2,payment approved
+2026-12-26T00:45:02.273Z,req-bf0036be,order.finished,INFO,primary,,,,201,57,ord-945ba99d,,1.4.2,order created
+2026-12-26T00:45:02.680Z,req-d8e0bb02,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:02.790Z,req-d8e0bb02,payment.approved,INFO,primary,payments,200,,,110,,,1.4.2,payment approved
+2026-12-26T00:45:02.793Z,req-d8e0bb02,order.finished,INFO,primary,,,,201,114,ord-8519787d,,1.4.2,order created
+2026-12-26T00:45:03.195Z,req-78e23ad9,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:03.229Z,req-78e23ad9,payment.rejected,ERROR,reserve,payments,401,invalid_token,,34,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:03.234Z,req-78e23ad9,order.finished,ERROR,reserve,,,,502,39,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:03.694Z,req-194d4ca0,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:03.759Z,req-194d4ca0,payment.approved,INFO,primary,payments,200,,,65,,,1.4.2,payment approved
+2026-12-26T00:45:03.764Z,req-194d4ca0,order.finished,INFO,primary,,,,201,69,ord-c20044e1,,1.4.2,order created
+2026-12-26T00:45:04.228Z,req-ca9b2a38,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:04.309Z,req-ca9b2a38,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:45:04.313Z,req-ca9b2a38,order.finished,INFO,primary,,,,201,85,ord-7e5fbf7b,,1.4.2,order created
+2026-12-26T00:45:04.722Z,req-a357e370,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:04.830Z,req-a357e370,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:45:04.835Z,req-a357e370,order.finished,INFO,primary,,,,201,113,ord-0152035d,,1.4.2,order created
+2026-12-26T00:45:05.216Z,req-e6fdd183,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:05.252Z,req-e6fdd183,payment.rejected,ERROR,reserve,payments,401,invalid_token,,36,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:05.256Z,req-e6fdd183,order.finished,ERROR,reserve,,,,502,40,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:05.696Z,req-0072a783,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:05.790Z,req-0072a783,payment.approved,INFO,primary,payments,200,,,94,,,1.4.2,payment approved
+2026-12-26T00:45:05.795Z,req-0072a783,order.finished,INFO,primary,,,,201,99,ord-7bd7250b,,1.4.2,order created
+2026-12-26T00:45:06.212Z,req-9b89295f,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:06.321Z,req-9b89295f,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:45:06.325Z,req-9b89295f,order.finished,INFO,primary,,,,201,114,ord-170afa20,,1.4.2,order created
+2026-12-26T00:45:06.693Z,req-100dfe6f,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:06.740Z,req-100dfe6f,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:45:06.744Z,req-100dfe6f,order.finished,INFO,primary,,,,201,51,ord-96458884,,1.4.2,order created
+2026-12-26T00:45:07.237Z,req-7e5d696b,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:07.271Z,req-7e5d696b,payment.rejected,ERROR,reserve,payments,401,invalid_token,,33,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:07.274Z,req-7e5d696b,order.finished,ERROR,reserve,,,,502,38,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:07.711Z,req-387b9c37,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:07.781Z,req-387b9c37,payment.approved,INFO,primary,payments,200,,,69,,,1.4.2,payment approved
+2026-12-26T00:45:07.784Z,req-387b9c37,order.finished,INFO,primary,,,,201,73,ord-e92f3039,,1.4.2,order created
+2026-12-26T00:45:08.200Z,req-e1394001,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:08.292Z,req-e1394001,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:45:08.297Z,req-e1394001,order.finished,INFO,primary,,,,201,97,ord-eda180f1,,1.4.2,order created
+2026-12-26T00:45:08.756Z,req-8fc1f35e,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:08.804Z,req-8fc1f35e,payment.approved,INFO,primary,payments,200,,,48,,,1.4.2,payment approved
+2026-12-26T00:45:08.808Z,req-8fc1f35e,order.finished,INFO,primary,,,,201,52,ord-8af84635,,1.4.2,order created
+2026-12-26T00:45:09.293Z,req-6e630edd,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:09.332Z,req-6e630edd,payment.rejected,ERROR,reserve,payments,401,invalid_token,,40,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:09.337Z,req-6e630edd,order.finished,ERROR,reserve,,,,502,45,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:09.808Z,req-8bc7bfa4,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:09.866Z,req-8bc7bfa4,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:45:09.870Z,req-8bc7bfa4,order.finished,INFO,primary,,,,201,62,ord-70f28558,,1.4.2,order created
+2026-12-26T00:45:10.295Z,req-457e8fbe,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:10.388Z,req-457e8fbe,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:45:10.392Z,req-457e8fbe,order.finished,INFO,primary,,,,201,97,ord-0bbed3c8,,1.4.2,order created
+2026-12-26T00:45:10.805Z,req-8671775c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:10.862Z,req-8671775c,payment.approved,INFO,primary,payments,200,,,56,,,1.4.2,payment approved
+2026-12-26T00:45:10.866Z,req-8671775c,order.finished,INFO,primary,,,,201,60,ord-a2d3bb5e,,1.4.2,order created
+2026-12-26T00:45:11.353Z,req-48174873,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:11.385Z,req-48174873,payment.rejected,ERROR,reserve,payments,401,invalid_token,,32,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:11.390Z,req-48174873,order.finished,ERROR,reserve,,,,502,37,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:11.881Z,req-853fe0e1,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:11.924Z,req-853fe0e1,payment.approved,INFO,primary,payments,200,,,42,,,1.4.2,payment approved
+2026-12-26T00:45:11.928Z,req-853fe0e1,order.finished,INFO,primary,,,,201,47,ord-5a6f0eae,,1.4.2,order created
+2026-12-26T00:45:12.373Z,req-98174aad,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:45:12.376Z,req-98174aad,order.finished,WARN,,,,validation_failed,400,3,,,1.4.2,order rejected: invalid request
+2026-12-26T00:45:12.853Z,req-aed87758,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:12.906Z,req-aed87758,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:45:12.910Z,req-aed87758,order.finished,INFO,primary,,,,201,57,ord-21666548,,1.4.2,order created
+2026-12-26T00:45:13.355Z,req-1a7f02b4,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:13.471Z,req-1a7f02b4,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:45:13.476Z,req-1a7f02b4,order.finished,INFO,primary,,,,201,121,ord-d5619f90,,1.4.2,order created
+2026-12-26T00:45:13.908Z,req-d4b7cd57,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:13.931Z,req-d4b7cd57,payment.rejected,ERROR,reserve,payments,401,invalid_token,,22,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:13.935Z,req-d4b7cd57,order.finished,ERROR,reserve,,,,502,28,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:14.416Z,req-a2b58945,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:14.503Z,req-a2b58945,payment.approved,INFO,primary,payments,200,,,86,,,1.4.2,payment approved
+2026-12-26T00:45:14.506Z,req-a2b58945,order.finished,INFO,primary,,,,201,90,ord-f4bc53a2,,1.4.2,order created
+2026-12-26T00:45:14.900Z,req-09c09d4d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:14.945Z,req-09c09d4d,payment.approved,INFO,primary,payments,200,,,44,,,1.4.2,payment approved
+2026-12-26T00:45:14.949Z,req-09c09d4d,order.finished,INFO,primary,,,,201,48,ord-34215889,,1.4.2,order created
+2026-12-26T00:45:15.370Z,req-95e1c8bc,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:15.457Z,req-95e1c8bc,payment.approved,INFO,primary,payments,200,,,88,,,1.4.2,payment approved
+2026-12-26T00:45:15.462Z,req-95e1c8bc,order.finished,INFO,primary,,,,201,92,ord-bc5b2238,,1.4.2,order created
+2026-12-26T00:45:15.927Z,req-db1662f1,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:15.963Z,req-db1662f1,payment.rejected,ERROR,reserve,payments,401,invalid_token,,35,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:15.968Z,req-db1662f1,order.finished,ERROR,reserve,,,,502,40,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:16.427Z,req-c8a57f19,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:16.516Z,req-c8a57f19,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:45:16.521Z,req-c8a57f19,order.finished,INFO,primary,,,,201,94,ord-a9b50a35,,1.4.2,order created
+2026-12-26T00:45:16.887Z,req-8914355d,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:16.977Z,req-8914355d,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:45:16.981Z,req-8914355d,order.finished,INFO,primary,,,,201,93,ord-faa4f020,,1.4.2,order created
+2026-12-26T00:45:17.373Z,req-3bdae31f,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:17.430Z,req-3bdae31f,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:45:17.435Z,req-3bdae31f,order.finished,INFO,primary,,,,201,62,ord-606d775b,,1.4.2,order created
+2026-12-26T00:45:17.884Z,req-1790313a,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:17.925Z,req-1790313a,payment.rejected,ERROR,reserve,payments,401,invalid_token,,40,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:17.930Z,req-1790313a,order.finished,ERROR,reserve,,,,502,45,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:18.360Z,req-1e4bc558,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:18.481Z,req-1e4bc558,payment.approved,INFO,primary,payments,200,,,120,,,1.4.2,payment approved
+2026-12-26T00:45:18.485Z,req-1e4bc558,order.finished,INFO,primary,,,,201,125,ord-446805a2,,1.4.2,order created
+2026-12-26T00:45:18.824Z,req-09a7e469,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:18.911Z,req-09a7e469,payment.approved,INFO,primary,payments,200,,,86,,,1.4.2,payment approved
+2026-12-26T00:45:18.914Z,req-09a7e469,order.finished,INFO,primary,,,,201,90,ord-4469ac87,,1.4.2,order created
+2026-12-26T00:45:19.313Z,req-76f26e95,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:19.395Z,req-76f26e95,payment.approved,INFO,primary,payments,200,,,81,,,1.4.2,payment approved
+2026-12-26T00:45:19.398Z,req-76f26e95,order.finished,INFO,primary,,,,201,85,ord-0a96b00f,,1.4.2,order created
+2026-12-26T00:45:19.832Z,req-49c207b0,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:19.859Z,req-49c207b0,payment.rejected,ERROR,reserve,payments,401,invalid_token,,27,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:19.862Z,req-49c207b0,order.finished,ERROR,reserve,,,,502,30,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:20.297Z,req-d10093b2,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:20.388Z,req-d10093b2,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:45:20.393Z,req-d10093b2,order.finished,INFO,primary,,,,201,96,ord-2ca7bf54,,1.4.2,order created
+2026-12-26T00:45:20.846Z,req-e4226ab1,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:20.907Z,req-e4226ab1,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:45:20.910Z,req-e4226ab1,order.finished,INFO,primary,,,,201,64,ord-84b787d4,,1.4.2,order created
+2026-12-26T00:45:21.362Z,req-a6cb9492,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:21.469Z,req-a6cb9492,payment.approved,INFO,primary,payments,200,,,106,,,1.4.2,payment approved
+2026-12-26T00:45:21.473Z,req-a6cb9492,order.finished,INFO,primary,,,,201,111,ord-a460260a,,1.4.2,order created
+2026-12-26T00:45:21.895Z,req-d4676d0c,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:21.933Z,req-d4676d0c,payment.rejected,ERROR,reserve,payments,401,invalid_token,,38,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:21.937Z,req-d4676d0c,order.finished,ERROR,reserve,,,,502,42,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:22.414Z,req-cd0fea45,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:22.481Z,req-cd0fea45,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:45:22.485Z,req-cd0fea45,order.finished,INFO,primary,,,,201,72,ord-4ddc87b9,,1.4.2,order created
+2026-12-26T00:45:22.877Z,req-61e6ff2a,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:22.959Z,req-61e6ff2a,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:45:22.965Z,req-61e6ff2a,order.finished,INFO,primary,,,,201,88,ord-9514a1cc,,1.4.2,order created
+2026-12-26T00:45:23.344Z,req-e78639c3,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:23.427Z,req-e78639c3,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:45:23.431Z,req-e78639c3,order.finished,INFO,primary,,,,201,87,ord-470c4941,,1.4.2,order created
+2026-12-26T00:45:23.799Z,req-bbbe52e0,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:23.822Z,req-bbbe52e0,payment.rejected,ERROR,reserve,payments,401,invalid_token,,22,,,1.4.2,payment rejected by provider
+2026-12-26T00:45:23.826Z,req-bbbe52e0,order.finished,ERROR,reserve,,,,502,27,,,1.4.2,order failed: payment provider error
+2026-12-26T00:45:24.293Z,req-bf8e89f2,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:24.383Z,req-bf8e89f2,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:45:24.387Z,req-bf8e89f2,order.finished,INFO,primary,,,,201,94,ord-582e1da6,,1.4.2,order created
+2026-12-26T00:45:24.760Z,req-177fe77c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:24.818Z,req-177fe77c,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:45:24.823Z,req-177fe77c,order.finished,INFO,primary,,,,201,63,ord-3e5538e6,,1.4.2,order created
+2026-12-26T00:45:25.253Z,req-30a13399,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:25.333Z,req-30a13399,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:45:25.336Z,req-30a13399,order.finished,INFO,primary,,,,201,84,ord-040e288d,,1.4.2,order created
+2026-12-26T00:45:25.780Z,req-2893484e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:25.933Z,req-2893484e,payment.approved,INFO,reserve,payments,200,,,153,,,1.4.2,payment approved
+2026-12-26T00:45:25.938Z,req-2893484e,order.finished,INFO,reserve,,,,201,158,ord-00b624ce,,1.4.2,order created
+2026-12-26T00:45:26.269Z,req-af814292,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:45:26.274Z,req-af814292,order.finished,WARN,,,,validation_failed,400,5,,,1.4.2,order rejected: invalid request
+2026-12-26T00:45:26.798Z,req-003b879b,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:26.861Z,req-003b879b,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:45:26.866Z,req-003b879b,order.finished,INFO,primary,,,,201,67,ord-72cbe4b1,,1.4.2,order created
+2026-12-26T00:45:27.321Z,req-cfab8f49,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:27.419Z,req-cfab8f49,payment.approved,INFO,primary,payments,200,,,98,,,1.4.2,payment approved
+2026-12-26T00:45:27.424Z,req-cfab8f49,order.finished,INFO,primary,,,,201,103,ord-bc7a6cae,,1.4.2,order created
+2026-12-26T00:45:27.863Z,req-1ee4bc9b,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:27.930Z,req-1ee4bc9b,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:45:27.933Z,req-1ee4bc9b,order.finished,INFO,primary,,,,201,71,ord-75f34b89,,1.4.2,order created
+2026-12-26T00:45:28.370Z,req-a658fc09,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:28.545Z,req-a658fc09,payment.approved,INFO,reserve,payments,200,,,175,,,1.4.2,payment approved
+2026-12-26T00:45:28.550Z,req-a658fc09,order.finished,INFO,reserve,,,,201,181,ord-95d362c4,,1.4.2,order created
+2026-12-26T00:45:28.907Z,req-c73c6b0b,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:29.000Z,req-c73c6b0b,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:45:29.003Z,req-c73c6b0b,order.finished,INFO,primary,,,,201,96,ord-582eae99,,1.4.2,order created
+2026-12-26T00:45:29.429Z,req-683bcc73,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:29.534Z,req-683bcc73,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:45:29.539Z,req-683bcc73,order.finished,INFO,primary,,,,201,110,ord-d79590c8,,1.4.2,order created
+2026-12-26T00:45:29.940Z,req-272c455d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:30.022Z,req-272c455d,payment.approved,INFO,primary,payments,200,,,82,,,1.4.2,payment approved
+2026-12-26T00:45:30.026Z,req-272c455d,order.finished,INFO,primary,,,,201,86,ord-5bb452d4,,1.4.2,order created
+2026-12-26T00:45:30.455Z,req-53142efc,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:30.534Z,req-53142efc,payment.approved,INFO,reserve,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:45:30.539Z,req-53142efc,order.finished,INFO,reserve,,,,201,84,ord-0ba0ac3d,,1.4.2,order created
+2026-12-26T00:45:30.989Z,req-74efb4d7,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:31.047Z,req-74efb4d7,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:45:31.051Z,req-74efb4d7,order.finished,INFO,primary,,,,201,62,ord-ac872d4d,,1.4.2,order created
+2026-12-26T00:45:31.525Z,req-d7affc5c,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:31.584Z,req-d7affc5c,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:45:31.589Z,req-d7affc5c,order.finished,INFO,primary,,,,201,64,ord-9f905597,,1.4.2,order created
+2026-12-26T00:45:31.982Z,req-7067ae17,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:32.075Z,req-7067ae17,payment.approved,INFO,primary,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:45:32.079Z,req-7067ae17,order.finished,INFO,primary,,,,201,97,ord-8a037f56,,1.4.2,order created
+2026-12-26T00:45:32.519Z,req-1a6a0ec8,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:32.613Z,req-1a6a0ec8,payment.approved,INFO,reserve,payments,200,,,94,,,1.4.2,payment approved
+2026-12-26T00:45:32.618Z,req-1a6a0ec8,order.finished,INFO,reserve,,,,201,99,ord-dcf6d258,,1.4.2,order created
+2026-12-26T00:45:33.004Z,req-c451a589,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:33.065Z,req-c451a589,payment.approved,INFO,primary,payments,200,,,61,,,1.4.2,payment approved
+2026-12-26T00:45:33.069Z,req-c451a589,order.finished,INFO,primary,,,,201,66,ord-78ce5992,,1.4.2,order created
+2026-12-26T00:45:33.494Z,req-755be6f5,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:33.604Z,req-755be6f5,payment.approved,INFO,primary,payments,200,,,110,,,1.4.2,payment approved
+2026-12-26T00:45:33.608Z,req-755be6f5,order.finished,INFO,primary,,,,201,113,ord-036f8586,,1.4.2,order created
+2026-12-26T00:45:33.956Z,req-3af12fed,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:34.030Z,req-3af12fed,payment.approved,INFO,primary,payments,200,,,75,,,1.4.2,payment approved
+2026-12-26T00:45:34.034Z,req-3af12fed,order.finished,INFO,primary,,,,201,79,ord-69439b08,,1.4.2,order created
+2026-12-26T00:45:34.449Z,req-cf49c2b6,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:34.532Z,req-cf49c2b6,payment.approved,INFO,reserve,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:45:34.536Z,req-cf49c2b6,order.finished,INFO,reserve,,,,201,86,ord-ed433010,,1.4.2,order created
+2026-12-26T00:45:34.969Z,req-f1df372f,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:35.032Z,req-f1df372f,payment.approved,INFO,primary,payments,200,,,63,,,1.4.2,payment approved
+2026-12-26T00:45:35.035Z,req-f1df372f,order.finished,INFO,primary,,,,201,66,ord-931e1ebf,,1.4.2,order created
+2026-12-26T00:45:35.489Z,req-f036bfdb,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:35.555Z,req-f036bfdb,payment.approved,INFO,primary,payments,200,,,66,,,1.4.2,payment approved
+2026-12-26T00:45:35.559Z,req-f036bfdb,order.finished,INFO,primary,,,,201,71,ord-7252be8b,,1.4.2,order created
+2026-12-26T00:45:36.027Z,req-9f57b349,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:36.097Z,req-9f57b349,payment.approved,INFO,primary,payments,200,,,70,,,1.4.2,payment approved
+2026-12-26T00:45:36.102Z,req-9f57b349,order.finished,INFO,primary,,,,201,75,ord-9a3b4d26,,1.4.2,order created
+2026-12-26T00:45:36.519Z,req-7f1e64fa,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:36.582Z,req-7f1e64fa,payment.approved,INFO,reserve,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:45:36.586Z,req-7f1e64fa,order.finished,INFO,reserve,,,,201,67,ord-7387e56d,,1.4.2,order created
+2026-12-26T00:45:37.017Z,req-766544f5,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:37.122Z,req-766544f5,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:45:37.126Z,req-766544f5,order.finished,INFO,primary,,,,201,109,ord-5cd01b65,,1.4.2,order created
+2026-12-26T00:45:37.554Z,req-b7059495,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:37.609Z,req-b7059495,payment.approved,INFO,primary,payments,200,,,55,,,1.4.2,payment approved
+2026-12-26T00:45:37.613Z,req-b7059495,order.finished,INFO,primary,,,,201,59,ord-67019e21,,1.4.2,order created
+2026-12-26T00:45:38.050Z,req-7c6b2679,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:38.095Z,req-7c6b2679,payment.approved,INFO,primary,payments,200,,,45,,,1.4.2,payment approved
+2026-12-26T00:45:38.098Z,req-7c6b2679,order.finished,INFO,primary,,,,201,48,ord-39dfa5f2,,1.4.2,order created
+2026-12-26T00:45:38.508Z,req-b6a056ca,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:45:38.511Z,req-b6a056ca,order.finished,WARN,,,,validation_failed,400,3,,,1.4.2,order rejected: invalid request
+2026-12-26T00:45:38.959Z,req-69022d3b,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:39.143Z,req-69022d3b,payment.approved,INFO,reserve,payments,200,,,184,,,1.4.2,payment approved
+2026-12-26T00:45:39.148Z,req-69022d3b,order.finished,INFO,reserve,,,,201,189,ord-2c010799,,1.4.2,order created
+2026-12-26T00:45:39.467Z,req-6c4ea657,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:39.534Z,req-6c4ea657,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:45:39.538Z,req-6c4ea657,order.finished,INFO,primary,,,,201,70,ord-abf3ddb0,,1.4.2,order created
+2026-12-26T00:45:39.948Z,req-cf03ba86,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:40.048Z,req-cf03ba86,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:45:40.052Z,req-cf03ba86,order.finished,INFO,primary,,,,201,104,ord-fe5bd85b,,1.4.2,order created
+2026-12-26T00:45:40.475Z,req-a902e715,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:40.575Z,req-a902e715,payment.approved,INFO,primary,payments,200,,,100,,,1.4.2,payment approved
+2026-12-26T00:45:40.580Z,req-a902e715,order.finished,INFO,primary,,,,201,105,ord-d69ac2f8,,1.4.2,order created
+2026-12-26T00:45:40.960Z,req-6ca9d313,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:41.032Z,req-6ca9d313,payment.approved,INFO,reserve,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:45:41.036Z,req-6ca9d313,order.finished,INFO,reserve,,,,201,76,ord-52eaf831,,1.4.2,order created
+2026-12-26T00:45:41.504Z,req-9d161ac1,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:41.608Z,req-9d161ac1,payment.approved,INFO,primary,payments,200,,,104,,,1.4.2,payment approved
+2026-12-26T00:45:41.611Z,req-9d161ac1,order.finished,INFO,primary,,,,201,108,ord-dde2d4fb,,1.4.2,order created
+2026-12-26T00:45:42.013Z,req-159becc3,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:42.117Z,req-159becc3,payment.approved,INFO,primary,payments,200,,,104,,,1.4.2,payment approved
+2026-12-26T00:45:42.121Z,req-159becc3,order.finished,INFO,primary,,,,201,109,ord-5262a364,,1.4.2,order created
+2026-12-26T00:45:42.557Z,req-ec91e688,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:42.630Z,req-ec91e688,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:45:42.635Z,req-ec91e688,order.finished,INFO,primary,,,,201,78,ord-ce6a66ad,,1.4.2,order created
+2026-12-26T00:45:43.084Z,req-c42eceb5,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:43.256Z,req-c42eceb5,payment.approved,INFO,reserve,payments,200,,,172,,,1.4.2,payment approved
+2026-12-26T00:45:43.260Z,req-c42eceb5,order.finished,INFO,reserve,,,,201,176,ord-4b61eda2,,1.4.2,order created
+2026-12-26T00:45:43.541Z,req-efba8bdf,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:43.645Z,req-efba8bdf,payment.approved,INFO,primary,payments,200,,,104,,,1.4.2,payment approved
+2026-12-26T00:45:43.650Z,req-efba8bdf,order.finished,INFO,primary,,,,201,109,ord-d61085d4,,1.4.2,order created
+2026-12-26T00:45:44.001Z,req-d69721f2,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:44.071Z,req-d69721f2,payment.approved,INFO,primary,payments,200,,,69,,,1.4.2,payment approved
+2026-12-26T00:45:44.075Z,req-d69721f2,order.finished,INFO,primary,,,,201,74,ord-e38b9532,,1.4.2,order created
+2026-12-26T00:45:44.503Z,req-cc1bdd42,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:44.612Z,req-cc1bdd42,payment.approved,INFO,primary,payments,200,,,109,,,1.4.2,payment approved
+2026-12-26T00:45:44.616Z,req-cc1bdd42,order.finished,INFO,primary,,,,201,113,ord-61c1d13d,,1.4.2,order created
+2026-12-26T00:45:45.043Z,req-3a4645b2,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:45.151Z,req-3a4645b2,payment.approved,INFO,reserve,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:45:45.156Z,req-3a4645b2,order.finished,INFO,reserve,,,,201,113,ord-a391241a,,1.4.2,order created
+2026-12-26T00:45:45.585Z,req-e2e9350f,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:45.675Z,req-e2e9350f,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:45:45.679Z,req-e2e9350f,order.finished,INFO,primary,,,,201,94,ord-fadf754b,,1.4.2,order created
+2026-12-26T00:45:46.136Z,req-5e0ec9c4,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:46.187Z,req-5e0ec9c4,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:45:46.190Z,req-5e0ec9c4,order.finished,INFO,primary,,,,201,54,ord-bb9cd090,,1.4.2,order created
+2026-12-26T00:45:46.634Z,req-8cc5eefb,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:46.714Z,req-8cc5eefb,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:45:46.719Z,req-8cc5eefb,order.finished,INFO,primary,,,,201,85,ord-02ed56a8,,1.4.2,order created
+2026-12-26T00:45:47.127Z,req-d5b889bf,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:47.304Z,req-d5b889bf,payment.approved,INFO,reserve,payments,200,,,177,,,1.4.2,payment approved
+2026-12-26T00:45:47.307Z,req-d5b889bf,order.finished,INFO,reserve,,,,201,180,ord-c96b24ef,,1.4.2,order created
+2026-12-26T00:45:47.667Z,req-73507f1c,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:47.718Z,req-73507f1c,payment.approved,INFO,primary,payments,200,,,51,,,1.4.2,payment approved
+2026-12-26T00:45:47.723Z,req-73507f1c,order.finished,INFO,primary,,,,201,57,ord-121187af,,1.4.2,order created
+2026-12-26T00:45:48.199Z,req-e07b4cec,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:48.319Z,req-e07b4cec,payment.approved,INFO,primary,payments,200,,,119,,,1.4.2,payment approved
+2026-12-26T00:45:48.322Z,req-e07b4cec,order.finished,INFO,primary,,,,201,123,ord-258dfb3c,,1.4.2,order created
+2026-12-26T00:45:48.682Z,req-770b4ed7,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:48.740Z,req-770b4ed7,payment.approved,INFO,primary,payments,200,,,58,,,1.4.2,payment approved
+2026-12-26T00:45:48.744Z,req-770b4ed7,order.finished,INFO,primary,,,,201,62,ord-2cd2dbb5,,1.4.2,order created
+2026-12-26T00:45:49.165Z,req-8cdf7564,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:49.320Z,req-8cdf7564,payment.approved,INFO,reserve,payments,200,,,155,,,1.4.2,payment approved
+2026-12-26T00:45:49.324Z,req-8cdf7564,order.finished,INFO,reserve,,,,201,159,ord-56de282b,,1.4.2,order created
+2026-12-26T00:45:49.688Z,req-b18ac19f,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:49.751Z,req-b18ac19f,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:45:49.756Z,req-b18ac19f,order.finished,INFO,primary,,,,201,68,ord-73aba21e,,1.4.2,order created
+2026-12-26T00:45:50.152Z,req-e4ec956f,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:50.232Z,req-e4ec956f,payment.approved,INFO,primary,payments,200,,,80,,,1.4.2,payment approved
+2026-12-26T00:45:50.235Z,req-e4ec956f,order.finished,INFO,primary,,,,201,83,ord-f92a03bd,,1.4.2,order created
+2026-12-26T00:45:50.695Z,req-01cb6976,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:50.781Z,req-01cb6976,payment.approved,INFO,primary,payments,200,,,85,,,1.4.2,payment approved
+2026-12-26T00:45:50.786Z,req-01cb6976,order.finished,INFO,primary,,,,201,91,ord-6eb8e1c7,,1.4.2,order created
+2026-12-26T00:45:51.167Z,req-f594f23e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:45:51.274Z,req-f594f23e,payment.approved,INFO,reserve,payments,200,,,107,,,1.4.2,payment approved
+2026-12-26T00:45:51.278Z,req-f594f23e,order.finished,INFO,reserve,,,,201,112,ord-09d6b350,,1.4.2,order created
+2026-12-26T00:45:51.709Z,req-b5c39e6d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:51.788Z,req-b5c39e6d,payment.approved,INFO,primary,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:45:51.793Z,req-b5c39e6d,order.finished,INFO,primary,,,,201,83,ord-ded7e1f4,,1.4.2,order created
+2026-12-26T00:45:52.204Z,req-92482d14,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:52.323Z,req-92482d14,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:45:52.327Z,req-92482d14,order.finished,INFO,primary,,,,201,123,ord-2b1d3233,,1.4.2,order created
+2026-12-26T00:45:52.764Z,req-75f54d88,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:52.859Z,req-75f54d88,payment.approved,INFO,primary,payments,200,,,95,,,1.4.2,payment approved
+2026-12-26T00:45:52.864Z,req-75f54d88,order.finished,INFO,primary,,,,201,100,ord-8b606241,,1.4.2,order created
+2026-12-26T00:45:53.232Z,req-a7919bcc,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:45:53.367Z,req-a7919bcc,payment.approved,INFO,reserve,payments,200,,,134,,,1.4.2,payment approved
+2026-12-26T00:45:53.372Z,req-a7919bcc,order.finished,INFO,reserve,,,,201,140,ord-7905e0d1,,1.4.2,order created
+2026-12-26T00:45:53.726Z,req-0e5b9b95,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:53.768Z,req-0e5b9b95,payment.approved,INFO,primary,payments,200,,,41,,,1.4.2,payment approved
+2026-12-26T00:45:53.772Z,req-0e5b9b95,order.finished,INFO,primary,,,,201,45,ord-b75ddddf,,1.4.2,order created
+2026-12-26T00:45:54.192Z,req-e83c2a47,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:54.271Z,req-e83c2a47,payment.approved,INFO,primary,payments,200,,,79,,,1.4.2,payment approved
+2026-12-26T00:45:54.276Z,req-e83c2a47,order.finished,INFO,primary,,,,201,84,ord-432954b0,,1.4.2,order created
+2026-12-26T00:45:54.715Z,req-2f98033d,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:54.775Z,req-2f98033d,payment.approved,INFO,primary,payments,200,,,60,,,1.4.2,payment approved
+2026-12-26T00:45:54.780Z,req-2f98033d,order.finished,INFO,primary,,,,201,65,ord-194578fc,,1.4.2,order created
+2026-12-26T00:45:55.218Z,req-71ab0664,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:55.353Z,req-71ab0664,payment.approved,INFO,reserve,payments,200,,,134,,,1.4.2,payment approved
+2026-12-26T00:45:55.358Z,req-71ab0664,order.finished,INFO,reserve,,,,201,139,ord-8e76925b,,1.4.2,order created
+2026-12-26T00:45:55.748Z,req-cba12840,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:55.809Z,req-cba12840,payment.approved,INFO,primary,payments,200,,,60,,,1.4.2,payment approved
+2026-12-26T00:45:55.814Z,req-cba12840,order.finished,INFO,primary,,,,201,65,ord-af6a711f,,1.4.2,order created
+2026-12-26T00:45:56.275Z,req-779441ba,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:56.324Z,req-779441ba,payment.approved,INFO,primary,payments,200,,,50,,,1.4.2,payment approved
+2026-12-26T00:45:56.328Z,req-779441ba,order.finished,INFO,primary,,,,201,54,ord-597a1dd8,,1.4.2,order created
+2026-12-26T00:45:56.796Z,req-a04f6394,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:56.849Z,req-a04f6394,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:45:56.854Z,req-a04f6394,order.finished,INFO,primary,,,,201,58,ord-5e650a4f,,1.4.2,order created
+2026-12-26T00:45:57.273Z,req-865459c1,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:57.434Z,req-865459c1,payment.approved,INFO,reserve,payments,200,,,161,,,1.4.2,payment approved
+2026-12-26T00:45:57.438Z,req-865459c1,order.finished,INFO,reserve,,,,201,165,ord-2b31e636,,1.4.2,order created
+2026-12-26T00:45:57.805Z,req-e42c8f01,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:57.923Z,req-e42c8f01,payment.approved,INFO,primary,payments,200,,,117,,,1.4.2,payment approved
+2026-12-26T00:45:57.928Z,req-e42c8f01,order.finished,INFO,primary,,,,201,123,ord-274c9a3a,,1.4.2,order created
+2026-12-26T00:45:58.339Z,req-0225393f,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:58.441Z,req-0225393f,payment.approved,INFO,primary,payments,200,,,102,,,1.4.2,payment approved
+2026-12-26T00:45:58.446Z,req-0225393f,order.finished,INFO,primary,,,,201,107,ord-1de476ac,,1.4.2,order created
+2026-12-26T00:45:58.793Z,req-4aaf1293,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:45:58.875Z,req-4aaf1293,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:45:58.880Z,req-4aaf1293,order.finished,INFO,primary,,,,201,88,ord-a9a036d3,,1.4.2,order created
+2026-12-26T00:45:59.337Z,req-19179072,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:45:59.421Z,req-19179072,payment.approved,INFO,reserve,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:45:59.424Z,req-19179072,order.finished,INFO,reserve,,,,201,87,ord-d282d789,,1.4.2,order created
+2026-12-26T00:45:59.885Z,req-fed64cfc,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:45:59.938Z,req-fed64cfc,payment.approved,INFO,primary,payments,200,,,53,,,1.4.2,payment approved
+2026-12-26T00:45:59.943Z,req-fed64cfc,order.finished,INFO,primary,,,,201,58,ord-26832d78,,1.4.2,order created
+2026-12-26T00:46:00.405Z,req-b9bcb9a4,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:00.464Z,req-b9bcb9a4,payment.approved,INFO,primary,payments,200,,,59,,,1.4.2,payment approved
+2026-12-26T00:46:00.467Z,req-b9bcb9a4,order.finished,INFO,primary,,,,201,63,ord-a6b7c5f2,,1.4.2,order created
+2026-12-26T00:46:00.880Z,req-a3d890eb,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:00.955Z,req-a3d890eb,payment.approved,INFO,primary,payments,200,,,75,,,1.4.2,payment approved
+2026-12-26T00:46:00.959Z,req-a3d890eb,order.finished,INFO,primary,,,,201,80,ord-fccc2800,,1.4.2,order created
+2026-12-26T00:46:01.366Z,req-913cee96,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:01.531Z,req-913cee96,payment.approved,INFO,reserve,payments,200,,,165,,,1.4.2,payment approved
+2026-12-26T00:46:01.536Z,req-913cee96,order.finished,INFO,reserve,,,,201,170,ord-5cbf0983,,1.4.2,order created
+2026-12-26T00:46:01.915Z,req-e29b10e1,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:02.004Z,req-e29b10e1,payment.approved,INFO,primary,payments,200,,,89,,,1.4.2,payment approved
+2026-12-26T00:46:02.009Z,req-e29b10e1,order.finished,INFO,primary,,,,201,94,ord-f4a99b7b,,1.4.2,order created
+2026-12-26T00:46:02.391Z,req-a5f10062,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:02.469Z,req-a5f10062,payment.approved,INFO,primary,payments,200,,,78,,,1.4.2,payment approved
+2026-12-26T00:46:02.474Z,req-a5f10062,order.finished,INFO,primary,,,,201,83,ord-4e6fa49f,,1.4.2,order created
+2026-12-26T00:46:02.857Z,req-ca517ec6,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:02.940Z,req-ca517ec6,payment.approved,INFO,primary,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:46:02.944Z,req-ca517ec6,order.finished,INFO,primary,,,,201,88,ord-2825994e,,1.4.2,order created
+2026-12-26T00:46:03.374Z,req-2f76890a,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:03.457Z,req-2f76890a,payment.approved,INFO,reserve,payments,200,,,83,,,1.4.2,payment approved
+2026-12-26T00:46:03.462Z,req-2f76890a,order.finished,INFO,reserve,,,,201,88,ord-201f571e,,1.4.2,order created
+2026-12-26T00:46:03.899Z,req-4d6e008b,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:04.005Z,req-4d6e008b,payment.approved,INFO,primary,payments,200,,,105,,,1.4.2,payment approved
+2026-12-26T00:46:04.009Z,req-4d6e008b,order.finished,INFO,primary,,,,201,110,ord-f2e03e20,,1.4.2,order created
+2026-12-26T00:46:04.390Z,req-412ff435,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:04.457Z,req-412ff435,payment.approved,INFO,primary,payments,200,,,67,,,1.4.2,payment approved
+2026-12-26T00:46:04.462Z,req-412ff435,order.finished,INFO,primary,,,,201,72,ord-42862199,,1.4.2,order created
+2026-12-26T00:46:04.924Z,req-63cf3996,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:04.998Z,req-63cf3996,payment.approved,INFO,primary,payments,200,,,74,,,1.4.2,payment approved
+2026-12-26T00:46:05.002Z,req-63cf3996,order.finished,INFO,primary,,,,201,78,ord-1d1f3814,,1.4.2,order created
+2026-12-26T00:46:05.470Z,req-edca5a81,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:05.640Z,req-edca5a81,payment.approved,INFO,reserve,payments,200,,,169,,,1.4.2,payment approved
+2026-12-26T00:46:05.644Z,req-edca5a81,order.finished,INFO,reserve,,,,201,174,ord-3d9c9424,,1.4.2,order created
+2026-12-26T00:46:05.942Z,req-f657c0da,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:05.984Z,req-f657c0da,payment.approved,INFO,primary,payments,200,,,41,,,1.4.2,payment approved
+2026-12-26T00:46:05.989Z,req-f657c0da,order.finished,INFO,primary,,,,201,46,ord-a3d368b5,,1.4.2,order created
+2026-12-26T00:46:06.448Z,req-8f854c26,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:06.567Z,req-8f854c26,payment.approved,INFO,primary,payments,200,,,120,,,1.4.2,payment approved
+2026-12-26T00:46:06.572Z,req-8f854c26,order.finished,INFO,primary,,,,201,125,ord-befaaf10,,1.4.2,order created
+2026-12-26T00:46:06.937Z,req-ba95a63d,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:07.033Z,req-ba95a63d,payment.approved,INFO,primary,payments,200,,,96,,,1.4.2,payment approved
+2026-12-26T00:46:07.037Z,req-ba95a63d,order.finished,INFO,primary,,,,201,99,ord-f8b830b5,,1.4.2,order created
+2026-12-26T00:46:07.432Z,req-dc410b5f,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:07.585Z,req-dc410b5f,payment.approved,INFO,reserve,payments,200,,,153,,,1.4.2,payment approved
+2026-12-26T00:46:07.589Z,req-dc410b5f,order.finished,INFO,reserve,,,,201,157,ord-08fada19,,1.4.2,order created
+2026-12-26T00:46:07.914Z,req-b9e0bdb9,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:07.961Z,req-b9e0bdb9,payment.approved,INFO,primary,payments,200,,,46,,,1.4.2,payment approved
+2026-12-26T00:46:07.964Z,req-b9e0bdb9,order.finished,INFO,primary,,,,201,50,ord-661cc406,,1.4.2,order created
+2026-12-26T00:46:08.403Z,req-f081911e,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:08.475Z,req-f081911e,payment.approved,INFO,primary,payments,200,,,72,,,1.4.2,payment approved
+2026-12-26T00:46:08.478Z,req-f081911e,order.finished,INFO,primary,,,,201,76,ord-9a253d21,,1.4.2,order created
+2026-12-26T00:46:08.900Z,req-6af6f495,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:08.997Z,req-6af6f495,payment.approved,INFO,primary,payments,200,,,97,,,1.4.2,payment approved
+2026-12-26T00:46:09.000Z,req-6af6f495,order.finished,INFO,primary,,,,201,100,ord-a36c8660,,1.4.2,order created
+2026-12-26T00:46:09.440Z,req-45d60819,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:09.617Z,req-45d60819,payment.approved,INFO,reserve,payments,200,,,176,,,1.4.2,payment approved
+2026-12-26T00:46:09.620Z,req-45d60819,order.finished,INFO,reserve,,,,201,180,ord-be291b4a,,1.4.2,order created
+2026-12-26T00:46:09.944Z,req-fdbf5038,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:10.025Z,req-fdbf5038,payment.approved,INFO,primary,payments,200,,,81,,,1.4.2,payment approved
+2026-12-26T00:46:10.029Z,req-fdbf5038,order.finished,INFO,primary,,,,201,85,ord-225d7b62,,1.4.2,order created
+2026-12-26T00:46:10.401Z,req-eb83f3bd,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:10.478Z,req-eb83f3bd,payment.approved,INFO,primary,payments,200,,,77,,,1.4.2,payment approved
+2026-12-26T00:46:10.482Z,req-eb83f3bd,order.finished,INFO,primary,,,,201,82,ord-3d7fedfd,,1.4.2,order created
+2026-12-26T00:46:10.855Z,req-a6fdb10d,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:10.953Z,req-a6fdb10d,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:46:10.958Z,req-a6fdb10d,order.finished,INFO,primary,,,,201,103,ord-6199a8e7,,1.4.2,order created
+2026-12-26T00:46:11.347Z,req-b3663f17,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:11.515Z,req-b3663f17,payment.approved,INFO,reserve,payments,200,,,168,,,1.4.2,payment approved
+2026-12-26T00:46:11.519Z,req-b3663f17,order.finished,INFO,reserve,,,,201,172,ord-4c6b8a30,,1.4.2,order created
+2026-12-26T00:46:11.882Z,req-1dc4cccc,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:11.971Z,req-1dc4cccc,payment.approved,INFO,primary,payments,200,,,88,,,1.4.2,payment approved
+2026-12-26T00:46:11.976Z,req-1dc4cccc,order.finished,INFO,primary,,,,201,93,ord-7560fc0f,,1.4.2,order created
+2026-12-26T00:46:12.374Z,req-b10c7c6d,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:12.491Z,req-b10c7c6d,payment.approved,INFO,primary,payments,200,,,116,,,1.4.2,payment approved
+2026-12-26T00:46:12.496Z,req-b10c7c6d,order.finished,INFO,primary,,,,201,122,ord-7ff0e858,,1.4.2,order created
+2026-12-26T00:46:12.851Z,req-c71fcf4e,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:12.944Z,req-c71fcf4e,payment.approved,INFO,primary,payments,200,,,92,,,1.4.2,payment approved
+2026-12-26T00:46:12.949Z,req-c71fcf4e,order.finished,INFO,primary,,,,201,97,ord-bb2620bb,,1.4.2,order created
+2026-12-26T00:46:13.349Z,req-12079aef,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:13.459Z,req-12079aef,payment.approved,INFO,reserve,payments,200,,,110,,,1.4.2,payment approved
+2026-12-26T00:46:13.464Z,req-12079aef,order.finished,INFO,reserve,,,,201,115,ord-0e5b5e0d,,1.4.2,order created
+2026-12-26T00:46:13.803Z,req-0ba8f799,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:13.888Z,req-0ba8f799,payment.approved,INFO,primary,payments,200,,,85,,,1.4.2,payment approved
+2026-12-26T00:46:13.894Z,req-0ba8f799,order.finished,INFO,primary,,,,201,91,ord-2312a256,,1.4.2,order created
+2026-12-26T00:46:14.287Z,req-b9bbf377,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:14.405Z,req-b9bbf377,payment.approved,INFO,primary,payments,200,,,118,,,1.4.2,payment approved
+2026-12-26T00:46:14.409Z,req-b9bbf377,order.finished,INFO,primary,,,,201,121,ord-b513f6ac,,1.4.2,order created
+2026-12-26T00:46:14.794Z,req-11c0dbb4,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:14.869Z,req-11c0dbb4,payment.approved,INFO,primary,payments,200,,,74,,,1.4.2,payment approved
+2026-12-26T00:46:14.873Z,req-11c0dbb4,order.finished,INFO,primary,,,,201,79,ord-49632542,,1.4.2,order created
+2026-12-26T00:46:15.299Z,req-7db136dc,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:46:15.303Z,req-7db136dc,order.finished,WARN,,,,validation_failed,400,3,,,1.4.2,order rejected: invalid request
+2026-12-26T00:46:15.780Z,req-ffbe2c19,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:15.857Z,req-ffbe2c19,payment.approved,INFO,reserve,payments,200,,,77,,,1.4.2,payment approved
+2026-12-26T00:46:15.860Z,req-ffbe2c19,order.finished,INFO,reserve,,,,201,81,ord-c3772de7,,1.4.2,order created
+2026-12-26T00:46:16.269Z,req-6364152b,order.received,INFO,,,,,,,,0,1.4.2,order request received
+2026-12-26T00:46:16.274Z,req-6364152b,order.finished,WARN,,,,validation_failed,400,5,,,1.4.2,order rejected: invalid request
+2026-12-26T00:46:16.725Z,req-0851aa9b,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:16.817Z,req-0851aa9b,payment.approved,INFO,primary,payments,200,,,91,,,1.4.2,payment approved
+2026-12-26T00:46:16.821Z,req-0851aa9b,order.finished,INFO,primary,,,,201,96,ord-ad4941e1,,1.4.2,order created
+2026-12-26T00:46:17.239Z,req-864288be,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:17.308Z,req-864288be,payment.approved,INFO,primary,payments,200,,,69,,,1.4.2,payment approved
+2026-12-26T00:46:17.313Z,req-864288be,order.finished,INFO,primary,,,,201,74,ord-19c5f580,,1.4.2,order created
+2026-12-26T00:46:17.763Z,req-2d7842ca,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:17.836Z,req-2d7842ca,payment.approved,INFO,primary,payments,200,,,73,,,1.4.2,payment approved
+2026-12-26T00:46:17.840Z,req-2d7842ca,order.finished,INFO,primary,,,,201,77,ord-2a7a9038,,1.4.2,order created
+2026-12-26T00:46:18.289Z,req-c2355281,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:18.463Z,req-c2355281,payment.approved,INFO,reserve,payments,200,,,174,,,1.4.2,payment approved
+2026-12-26T00:46:18.468Z,req-c2355281,order.finished,INFO,reserve,,,,201,180,ord-20f70ab7,,1.4.2,order created
+2026-12-26T00:46:18.842Z,req-43a0f720,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:18.932Z,req-43a0f720,payment.approved,INFO,primary,payments,200,,,90,,,1.4.2,payment approved
+2026-12-26T00:46:18.937Z,req-43a0f720,order.finished,INFO,primary,,,,201,96,ord-976c271e,,1.4.2,order created
+2026-12-26T00:46:19.303Z,req-e3a1a80b,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:19.402Z,req-e3a1a80b,payment.approved,INFO,primary,payments,200,,,99,,,1.4.2,payment approved
+2026-12-26T00:46:19.405Z,req-e3a1a80b,order.finished,INFO,primary,,,,201,103,ord-c158f780,,1.4.2,order created
+2026-12-26T00:46:19.754Z,req-91847e6a,order.received,INFO,,,,,,,,5,1.4.2,order request received
+2026-12-26T00:46:19.823Z,req-91847e6a,payment.approved,INFO,primary,payments,200,,,70,,,1.4.2,payment approved
+2026-12-26T00:46:19.827Z,req-91847e6a,order.finished,INFO,primary,,,,201,73,ord-b8607d1d,,1.4.2,order created
+2026-12-26T00:46:20.244Z,req-13084776,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:20.396Z,req-13084776,payment.approved,INFO,reserve,payments,200,,,152,,,1.4.2,payment approved
+2026-12-26T00:46:20.399Z,req-13084776,order.finished,INFO,reserve,,,,201,156,ord-09185ba0,,1.4.2,order created
+2026-12-26T00:46:20.729Z,req-ce68ffc8,order.received,INFO,,,,,,,,4,1.4.2,order request received
+2026-12-26T00:46:20.798Z,req-ce68ffc8,payment.approved,INFO,primary,payments,200,,,68,,,1.4.2,payment approved
+2026-12-26T00:46:20.802Z,req-ce68ffc8,order.finished,INFO,primary,,,,201,73,ord-6811a6c1,,1.4.2,order created
+2026-12-26T00:46:21.219Z,req-44b78e07,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:21.276Z,req-44b78e07,payment.approved,INFO,primary,payments,200,,,57,,,1.4.2,payment approved
+2026-12-26T00:46:21.279Z,req-44b78e07,order.finished,INFO,primary,,,,201,61,ord-58caae35,,1.4.2,order created
+2026-12-26T00:46:21.705Z,req-643e803e,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:21.768Z,req-643e803e,payment.approved,INFO,primary,payments,200,,,62,,,1.4.2,payment approved
+2026-12-26T00:46:21.772Z,req-643e803e,order.finished,INFO,primary,,,,201,67,ord-b7722626,,1.4.2,order created
+2026-12-26T00:46:22.262Z,req-c6202f8d,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:22.413Z,req-c6202f8d,payment.approved,INFO,reserve,payments,200,,,151,,,1.4.2,payment approved
+2026-12-26T00:46:22.418Z,req-c6202f8d,order.finished,INFO,reserve,,,,201,156,ord-1d77797a,,1.4.2,order created
+2026-12-26T00:46:22.728Z,req-1cc47463,order.received,INFO,,,,,,,,1,1.4.2,order request received
+2026-12-26T00:46:22.843Z,req-1cc47463,payment.approved,INFO,primary,payments,200,,,115,,,1.4.2,payment approved
+2026-12-26T00:46:22.849Z,req-1cc47463,order.finished,INFO,primary,,,,201,121,ord-4b06d05a,,1.4.2,order created
+2026-12-26T00:46:23.221Z,req-faccdc19,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:23.313Z,req-faccdc19,payment.approved,INFO,primary,payments,200,,,91,,,1.4.2,payment approved
+2026-12-26T00:46:23.317Z,req-faccdc19,order.finished,INFO,primary,,,,201,97,ord-f8079b68,,1.4.2,order created
+2026-12-26T00:46:23.736Z,req-4bbdac30,order.received,INFO,,,,,,,,3,1.4.2,order request received
+2026-12-26T00:46:23.843Z,req-4bbdac30,payment.approved,INFO,primary,payments,200,,,108,,,1.4.2,payment approved
+2026-12-26T00:46:23.847Z,req-4bbdac30,order.finished,INFO,primary,,,,201,111,ord-3d69cf18,,1.4.2,order created
+2026-12-26T00:46:24.215Z,req-6faa9494,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:24.309Z,req-6faa9494,payment.approved,INFO,reserve,payments,200,,,93,,,1.4.2,payment approved
+2026-12-26T00:46:24.314Z,req-6faa9494,order.finished,INFO,reserve,,,,201,98,ord-67d2dbd7,,1.4.2,order created
+2026-12-26T00:46:24.675Z,req-c09a7195,order.received,INFO,,,,,,,,2,1.4.2,order request received
+2026-12-26T00:46:24.790Z,req-c09a7195,payment.approved,INFO,primary,payments,200,,,115,,,1.4.2,payment approved
+2026-12-26T00:46:24.793Z,req-c09a7195,order.finished,INFO,primary,,,,201,119,ord-7205e30c,,1.4.2,order created

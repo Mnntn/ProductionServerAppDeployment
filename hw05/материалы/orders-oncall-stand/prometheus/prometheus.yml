@@ -1,0 +1,14 @@
+# Prometheus сам ходит за метриками (pull-модель) каждые 5 секунд.
+# Правил записи и алертинга здесь нет: алерты на семинаре настраиваются в Grafana.
+global:
+  scrape_interval: 5s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: orders          # сервис заказов, GET http://orders:8080/metrics
+    static_configs:
+      - targets: ["orders:8080"]
+
+  - job_name: prometheus      # сам Prometheus
+    static_configs:
+      - targets: ["localhost:9090"]

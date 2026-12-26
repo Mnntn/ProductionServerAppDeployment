@@ -1,0 +1,10 @@
+# Политика уведомлений по умолчанию: всё отправляем в seminar-webhook.
+apiVersion: 1
+
+policies:
+  - orgId: 1
+    receiver: seminar-webhook
+    group_by: ["grafana_folder", "alertname"]
+    group_wait: 10s        # сколько ждать перед первым уведомлением о новой группе
+    group_interval: 30s    # как часто сообщать об изменениях в группе (в том числе resolved)
+    repeat_interval: 1h    # как часто напоминать о том же самом активном алерте

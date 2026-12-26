@@ -1,0 +1,23 @@
+# Filebeat читает JSON-логи сервиса orders из общего тома и отправляет их в Elasticsearch.
+filebeat.inputs:
+  - type: filestream
+    id: orders-jsonl
+    paths:
+      - /logs/*.jsonl
+    parsers:
+      - ndjson:
+          target: ""             # поля из JSON кладём в корень документа
+          overwrite_keys: true   # @timestamp и message из приложения заменяют служебные
+          add_error_key: true    # если строка не JSON — появится поле error.message
+
+processors:
+  # Убираем служебные поля Filebeat, чтобы в Kibana было видно в первую очередь поля приложения.
+  - drop_fields:
+      fields: ["agent", "ecs", "input", "host", "log.offset", "log.file.inode", "log.file.device_id", "log.file.fingerprint"]
+      ignore_missing: true
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch:9200"]
+  preset: latency   # отправлять события в Elasticsearch не реже раза в секунду
+
+logging.metrics.enabled: false

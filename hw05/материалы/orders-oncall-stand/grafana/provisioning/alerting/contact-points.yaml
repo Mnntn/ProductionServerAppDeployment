@@ -1,0 +1,13 @@
+# Контакт-пойнт: куда Grafana отправляет уведомления — вебхук на «пейджер» дежурного.
+apiVersion: 1
+
+contactPoints:
+  - orgId: 1
+    name: seminar-webhook
+    receivers:
+      - uid: seminar-webhook
+        type: webhook
+        disableResolveMessage: false   # присылать и «resolved», когда алерт закончился
+        settings:
+          url: http://pager:8080/notify
+          httpMethod: POST

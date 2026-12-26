@@ -1,0 +1,13 @@
+# Источник данных Prometheus создаётся автоматически при старте Grafana.
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    uid: prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: true
+    jsonData:
+      httpMethod: POST
+      timeInterval: 5s   # совпадает со scrape_interval в prometheus.yml

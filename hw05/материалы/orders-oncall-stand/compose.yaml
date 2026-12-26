@@ -1,0 +1,177 @@
+name: orders-oncall
+
+# Учебный стенд «Дежурство по сервису заказов» (семинар 5).
+# Запуск: docker compose up -d     Остановка: docker compose down     Сброс: docker compose down -v
+# Все порты опубликованы только на 127.0.0.1 — с других компьютеров стенд не виден.
+
+x-logging: &logging   # ограничиваем размер логов контейнеров, чтобы они не съели диск
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  # --- Приложение -----------------------------------------------------------
+  orders:            # сервис заказов: POST /orders, GET /ready, GET /metrics
+    image: python:3.12.16-slim
+    command: ["python", "-u", "/app/orders.py"]
+    volumes:
+      - ./orders:/app:ro
+      - logs:/logs                    # сюда пишется /logs/orders.jsonl
+    ports:
+      - "127.0.0.1:28080:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped
+    logging: *logging
+
+  loadgen:           # генератор нагрузки: ~2 заказа в секунду
+    image: python:3.12.16-slim
+    command: ["python", "-u", "/app/loadgen.py"]
+    volumes:
+      - ./loadgen:/app:ro
+    depends_on:
+      orders:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  pager:             # «пейджер» дежурного: принимает вебхуки Grafana
+    image: python:3.12.16-slim
+    command: ["python", "-u", "/app/pager.py"]
+    volumes:
+      - ./pager:/app:ro
+    ports:
+      - "127.0.0.1:28090:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/api/notifications', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped
+    logging: *logging
+
+  # --- Метрики и алерты ------------------------------------------------------
+  prometheus:
+    image: prom/prometheus:v3.16.0
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    ports:
+      - "127.0.0.1:29090:9090"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:9090/-/ready"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    depends_on:
+      orders:
+        condition: service_started
+    restart: unless-stopped
+    logging: *logging
+
+  grafana:
+    image: grafana/grafana:12.4.15
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: seminar-local
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      GF_SERVER_ROOT_URL: http://localhost:23000/
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"   # не скачивать плагины из интернета при старте
+    volumes:
+      - ./grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro   # источник данных Prometheus
+      - ./grafana/provisioning/alerting:/etc/grafana/provisioning/alerting:ro         # контакт-пойнт и политика уведомлений
+      - grafana-data:/var/lib/grafana
+    ports:
+      - "127.0.0.1:23000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/api/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+    depends_on:
+      prometheus:
+        condition: service_started
+      pager:
+        condition: service_started
+    restart: unless-stopped
+    logging: *logging
+
+  # --- Логи --------------------------------------------------------------------
+  elasticsearch:
+    image: elastic/elasticsearch:8.19.25
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+      xpack.ml.enabled: "false"                                  # машинное обучение не нужно — экономим память
+      ingest.geoip.downloader.enabled: "false"                   # не скачивать GeoIP-базы из интернета
+      cluster.routing.allocation.disk.threshold_enabled: "false" # не блокировать запись, если на диске мало места
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    ports:
+      - "127.0.0.1:29200:9200"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS 'http://127.0.0.1:9200/_cluster/health?wait_for_status=yellow&timeout=5s' > /dev/null"]
+      interval: 5s
+      timeout: 10s
+      retries: 60
+      start_period: 20s
+    restart: unless-stopped
+    logging: *logging
+
+  kibana:
+    image: elastic/kibana:8.19.25
+    environment:
+      ELASTICSEARCH_HOSTS: '["http://elasticsearch:9200"]'
+      SERVER_PUBLICBASEURL: http://localhost:25601
+      TELEMETRY_OPTIN: "false"
+      TELEMETRY_ALLOWCHANGINGOPTINSTATUS: "false"
+      NEWSFEED_ENABLED: "false"
+    ports:
+      - "127.0.0.1:25601:5601"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:5601/api/status > /dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  filebeat:          # читает /logs/*.jsonl и отправляет события в Elasticsearch
+    image: elastic/filebeat:8.19.25
+    command: ["-e", "--strict.perms=false"]
+    volumes:
+      - ./filebeat/filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+      - logs:/logs:ro
+      - filebeat-data:/usr/share/filebeat/data   # здесь Filebeat помнит, до какого места дочитал файл
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+      orders:
+        condition: service_started
+    restart: unless-stopped
+    logging: *logging
+
+volumes:
+  logs:
+  esdata:
+  grafana-data:
+  prometheus-data:
+  filebeat-data:
